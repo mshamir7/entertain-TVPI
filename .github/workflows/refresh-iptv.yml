@@ -128,6 +128,92 @@ jobs:
           import re
           STATUS.write_text(re.sub(r'Unique stream URLs: [0-9]+',f'Unique stream URLs: {len(seen)}',STATUS.read_text())+f'Local - New York: {len(local)} entries (including existing feeds)\n')
           PY
+      - name: Sort channels for TiviMax
+        run: |
+          python3 - <<'PY'
+          """Sort the generated playlist without changing guide IDs or URLs."""
+          from expand_channels import PLAYLIST, STATUS, parse, split_info
+          import re
+          
+          def organize(info):
+              prefix, name = split_info(info)
+              def attr(key):
+                  m = re.search(r'\b'+key+r'="([^"]*)"', prefix)
+                  return m[1] if m else ''
+              g = attr('group-title') or 'Other'
+              ident = attr('tvg-id')
+              n = ' '.join(re.sub(r'[ⓈⒼⓎⓉ]|\((?:\d{3,4}p|HD|SD)\)', '', name, flags=re.I).split()) or name
+              def has(pattern):
+                  return bool(re.search(pattern,n,re.I))
+              us = (g in ('USA','News - USA') or attr('tvg-country')=='US'
+                    or re.search(r'\.us(?:@.*)?
+        run: python3 build_epg.py
+      - name: Publish playlist and guide to repository
+        shell: bash
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add playlist.m3u playlist-status.txt .playlist-cache.json .extra-channels-cache.json epg-status.txt
+          if test -f epg.xml; then git add epg.xml; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public IPTV playlist and guide"
+            git push
+          fi
+,ident,re.I)
+                    or has(r'^(CBS News\b|ABC News Live\b|NBC News NOW|USA Today|SportsGrid|30A Ridiculous TV|Fox Weather)'))
+              if g == 'Local - New York': group='01 USA - Local New York'
+              elif g.startswith(('Movies:', 'VOD Movies','Documentaries:')): group='09 '+g
+              elif us and has(r'\b(NFL|American Football|College Football)\b'): group='02 USA - Football'
+              elif us and has(r'\b(NBA|WNBA|Basketball)\b'): group='03 USA - Basketball'
+              elif has(r'\b(soccer|FIFA|golazo|solocalcio)\b') or g=='Sports - Soccer': group='04 Soccer'
+              elif us and (g.startswith('Sports') or has(r'sport|^Stadium$|^Rev.n
+        run: python3 build_epg.py
+      - name: Publish playlist and guide to repository
+        shell: bash
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add playlist.m3u playlist-status.txt .playlist-cache.json .extra-channels-cache.json epg-status.txt
+          if test -f epg.xml; then git add epg.xml; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public IPTV playlist and guide"
+            git push
+          fi
+)): group='05 USA - Sports'
+              elif us and (g.startswith('News') or g in ('Business','Weather') or has(r'News|CNBC|Bloomberg|Reuters|FOX Live Now|Cheddar|Court TV|Weather|America.s Voice|Biz TV')): group='06 USA - News'
+              elif us and (g=='Entertainment' or has(r'Buzzr|Retro TV|Heartland|BBC Food|BBC Home|Docurama|Comedy|Music|Botflix TV')): group='07 USA - Entertainment'
+              elif us: group='08 USA - Television'
+              elif has(r'\b(kids|junior|children|cartoons)\b') and not g.startswith('VOD'): group='10 Kids'
+              elif g.startswith('News'): group='11 International News'
+              else: group='12 '+g
+              prefix=re.sub(r'\s+group-title="[^"]*"','',prefix)
+              return group,n,ident,f'{prefix} group-title="{group}",{n}'
+          
+          def main():
+              base=PLAYLIST.read_text(encoding='utf-8')
+              rows=[]
+              seen=set()
+              for info,url in parse(base):
+                  if url in seen: continue
+                  seen.add(url)
+                  group,n,ident,line=organize(info)
+                  rows.append((group,n.casefold(),ident,line,url))
+              rows.sort(key=lambda x:(x[0],x[1]))
+              if not rows: raise ValueError('Empty playlist')
+              lines=[base.splitlines()[0]]
+              counts={}
+              for group,name,ident,line,url in rows:
+                  key=(group,name,ident)
+                  counts[key]=counts.get(key,0)+1
+                  if counts[key]>1:
+                      line+=f' (Alternate {counts[key]-1})'
+                  lines.extend([line,url])
+              PLAYLIST.write_text('\n'.join(lines)+'\n',encoding='utf-8')
+              with STATUS.open('a',encoding='utf-8') as f:
+                  f.write('Order: USA first; identical URLs removed, alternate feeds retained.\n')
+          if __name__=='__main__':
+              main()
+          PY
       - name: Build filtered XMLTV guide
         run: python3 build_epg.py
       - name: Publish playlist and guide to repository
