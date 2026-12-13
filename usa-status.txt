@@ -5,7 +5,7 @@
 05 News: 37
 06 Movies: Shorts: 40
 06 Movies: World Classics: 263
-Guide IDs matched: 2
+Guide IDs matched: 38 of 57
 Live URL checks: 60
 Manifests returned: 36
 404/410 skipped this run; other results retained. No video playback test.
@@ -69,3 +69,64 @@ Monster Jam: HTTP 302
 NASA TV Media: manifest
 PFL MMA: HTTP 302
 Stryk TV: unconfirmed
+
+PlutoTV/us: 29 matched source schedules
+SamsungTVPlus/us: 21 matched source schedules
+Roku/all: 0 matched source schedules
+48 Hours: PlutoTV/us
+CBS News 24/7: PlutoTV/us
+ABC News: PlutoTV/us
+AccuWeather NOW: SamsungTVPlus/us
+America TeVe: no listings
+America's Voice: no listings
+Biz TV: no listings
+Bloomberg Originals: SamsungTVPlus/us
+Bloomberg TV US Live Event: no listings
+Bloomberg TV US Politics Live Event: no listings
+Bloomberg TV+: PlutoTV/us
+Bloomberg: no listings
+Botflix TV: no listings
+CBS News: PlutoTV/us
+CBS News Bay Area: PlutoTV/us
+CBS News Boston: PlutoTV/us
+CBS News Chicago: PlutoTV/us
+CBS News Colorado: PlutoTV/us
+CBS News Detroit: PlutoTV/us
+CBS News Los Angeles: PlutoTV/us
+CBS News Miami: PlutoTV/us
+CBS News Minnesota: PlutoTV/us
+CBS News New York: PlutoTV/us
+CBS News Philadelphia: PlutoTV/us
+CBS News Pittsburgh: PlutoTV/us
+CBS News Texas: PlutoTV/us
+CBS Sports Golazo Network: SamsungTVPlus/us
+CBS Sports HQ: PlutoTV/us
+Cheddar: no listings
+Court TV: PlutoTV/us
+Docurama: no listings
+Drybar Comedy: SamsungTVPlus/us
+FNX: no listings
+FOX Live Now: PlutoTV/us
+Fox Weather: existing guide
+Heartland: PlutoTV/us
+KTCA-DT5: no listings
+Moconomy: no listings
+Monster Jam: PlutoTV/us
+NASA TV Media: no listings
+NBC 4 New York - Local News: no listings
+NBC News NOW: PlutoTV/us
+NBC News: PlutoTV/us
+NBC Sports NOW: PlutoTV/us
+Newsmax TV: existing guide
+PFL MMA: PlutoTV/us
+Retro TV: no listings
+Rev'n: no listings
+Scripps News: PlutoTV/us
+SportsGrid: SamsungTVPlus/us
+Stadium: SamsungTVPlus/us
+Stryk TV: no listings
+USA Today: SamsungTVPlus/us
+FOX 5 New York - Local News: no listings
+WeatherNation: SamsungTVPlus/us
+Yahoo! Finance: SamsungTVPlus/us
+30A Ridiculous TV: no listings
