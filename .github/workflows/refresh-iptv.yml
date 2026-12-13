@@ -16,7 +16,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - name: Combine public playlists
@@ -105,13 +105,16 @@ jobs:
           if __name__ == "__main__":
               main()
           PY
-      - name: Publish playlist to repository
+      - name: Build filtered XMLTV guide
+        run: python3 build_epg.py
+      - name: Publish playlist and guide to repository
         shell: bash
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add playlist.m3u playlist-status.txt .playlist-cache.json
+          git add playlist.m3u playlist-status.txt .playlist-cache.json epg-status.txt
+          if test -f epg.xml; then git add epg.xml; fi
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh public IPTV playlist"
+            git commit -m "Refresh public IPTV playlist and guide"
             git push
           fi
