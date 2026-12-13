@@ -1,0 +1,117 @@
+name: Refresh personal IPTV playlist
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 9 * * *'
+  push:
+    paths:
+      - '.github/workflows/refresh-iptv.yml'
+
+permissions:
+  contents: write
+concurrency:
+  group: refresh-iptv
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Combine public playlists
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import json
+          import pathlib
+          import re
+          import urllib.parse
+          import urllib.request
+
+          sources = [
+              ("International", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"),
+              ("Public TV", "https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u"),
+              ("News", "https://raw.githubusercontent.com/freecasthub/public-iptv/main/news.m3u"),
+              ("Sports", "https://raw.githubusercontent.com/freecasthub/public-iptv/main/sports.m3u"),
+              ("Weather", "https://raw.githubusercontent.com/freecasthub/public-iptv/main/weather.m3u"),
+              ("Movies", "https://biskyt.github.io/legalFreeIPTVplaylist/movies.m3u"),
+          ]
+
+          def parse(body, category, source_url):
+              if not body.lstrip("\ufeff \r\n").startswith("#EXTM3U"):
+                  raise ValueError("Not an extended M3U playlist")
+              entries, info = [], None
+              for raw in body.splitlines():
+                  line = raw.strip().lstrip("\ufeff")
+                  if line.startswith("#EXTINF:"):
+                      info = line
+                  elif info and line and not line.startswith("#"):
+                      url = urllib.parse.urljoin(source_url, line)
+                      parsed = urllib.parse.urlsplit(url)
+                      if parsed.scheme in ("http", "https") and parsed.hostname and not parsed.username and not parsed.password:
+                          if not re.search(r'\bgroup-title="[^"]+"', info):
+                              info = re.sub(r'\s+group-title=""', '', info)
+                              # The first comma outside a quoted field separates name.
+                              quoted = False
+                              for i, c in enumerate(info):
+                                  if c == '"':
+                                      quoted = not quoted
+                                  elif c == "," and not quoted:
+                                      info = info[:i] + f' group-title="{category}"' + info[i:]
+                                      break
+                          entries.append([info, url])
+                      info = None
+              if not entries:
+                  raise ValueError("No usable HTTP(S) entries")
+              return entries
+
+          def main():
+              cachepath = pathlib.Path(".playlist-cache.json")
+              old = json.loads(cachepath.read_text()) if cachepath.exists() else {}
+              current, status = {}, []
+              for label, source in sources:
+                  try:
+                      req = urllib.request.Request(source, headers={"User-Agent": "PersonalPlaylist/1.0"})
+                      with urllib.request.urlopen(req, timeout=25) as response:
+                          body = response.read(16_000_001)
+                      if len(body) > 16_000_000:
+                          raise ValueError("Playlist exceeded size limit")
+                      current[source] = parse(body.decode("utf-8-sig"), label, source)
+                      status.append(f"{label}: {len(current[source])} entries")
+                  except Exception as exc:
+                      if old.get(source):
+                          current[source] = old[source]
+                          status.append(f"{label}: reused last successful list ({type(exc).__name__})")
+                      else:
+                          status.append(f"{label}: unavailable ({type(exc).__name__})")
+              seen, lines = set(), ["#EXTM3U"]
+              for label, source in sources:
+                  for info, url in current.get(source, []):
+                      if url not in seen:
+                          seen.add(url)
+                          lines.extend([info, url])
+              if not seen:
+                  raise SystemExit("No usable sources; existing playlist unchanged.")
+              pathlib.Path("playlist.m3u").write_text("\n".join(lines) + "\n", encoding="utf-8")
+              cachepath.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+              now = datetime.datetime.now(datetime.timezone.utc).isoformat()
+              pathlib.Path("playlist-status.txt").write_text(
+                  f"Last refresh attempt (UTC): {now}\nUnique stream URLs: {len(seen)}\n" + "\n".join(status) + "\n",
+                  encoding="utf-8")
+              print("\n".join(status), f"\nUnique stream URLs: {len(seen)}")
+
+          if __name__ == "__main__":
+              main()
+          PY
+      - name: Publish playlist to repository
+        shell: bash
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add playlist.m3u playlist-status.txt .playlist-cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public IPTV playlist"
+            git push
+          fi
