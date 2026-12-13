@@ -245,6 +245,78 @@ jobs:
           report.extend(name+': '+health[url] for _,name,_,_,url,movie in entries if not movie)
           Path('usa-status.txt').write_text('\n'.join(report)+'\n')
           PY
+      - name: Match US streaming guide listings by channel name
+        if: success()
+        run: |
+          if [ ! -s epg.xml ]; then exit 0; fi
+          python3 - <<'PY'
+          from build_epg import elements, date, norm, UTC
+          from pathlib import Path
+          from expand_channels import split_info
+          import gzip, io, re, datetime, urllib.request, collections, xml.etree.ElementTree as ET
+          now=datetime.datetime.now(UTC)
+          end=now+datetime.timedelta(hours=48)
+          aliases={'CBS News New York':['CBS News NY'],'FOX 5 New York - Local News':['FOX LOCAL New York','FOX 5 New York News','FOX 5 NY News'],'NBC 4 New York - Local News':['NBC New York News','NBC 4 New York News'],'CBS Sports Golazo Network':['CBS Sports Golazo'],'ABC News':['ABC News Live'],'FOX Live Now':['LiveNOW from FOX'],'NBC News':['NBC News NOW'],'CBS News':['CBS News 24/7'],'CBS News 24/7':['CBS News'],'Bloomberg':['Bloomberg Television US','Bloomberg TV US'],'Newsmax TV':['Newsmax'],'CBS News Bay Area':['CBS News San Francisco']}
+          ids={'SportsGrid':'SportsGrid.us','Botflix TV':'BotflixTV.us','CBS News Texas':'CBSNewsTexas.us'}
+          names={}
+          lookup=collections.defaultdict(set)
+          for file in ['usa.m3u','playlist.m3u']:
+              lines=Path(file).read_text().splitlines()
+              for j,line in enumerate(lines):
+                  if not line.startswith('#EXTINF:') or 'tvg-type="movie"' in line or 'group-title="06 Movies' in line: continue
+                  prefix,name=split_info(line)
+                  name=re.sub(r' \(Alternate \d+\)$','',name)
+                  match=re.search(r'\btvg-id="([^"]*)"',prefix)
+                  ident=match[1] if match else ''
+                  if not ident and name in ids:
+                      ident=ids[name]
+                      lines[j]=line.replace('tvg-id=""','tvg-id="'+ident+'"') if match else line.replace('#EXTINF:-1 ',f'#EXTINF:-1 tvg-id="{ident}" ',1)
+                  if file=='usa.m3u' and ident:
+                      names[ident]=name
+                      for label in [name]+aliases.get(name,[]): lookup[norm(label)].add(ident)
+              Path(file).write_text('\n'.join(lines)+'\n')
+          tree=ET.parse('epg.xml')
+          root=tree.getroot()
+          existing={p.get('channel') for p in root.findall('programme') if (date(p.get('stop','')) or now)>now}
+          best={}
+          notes=[]
+          for service in ['PlutoTV/us','SamsungTVPlus/us','Roku/all']:
+              try:
+                  url='https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/'+service+'.xml.gz'
+                  with urllib.request.urlopen(url,timeout=35) as f: data=f.read(32000001)
+                  if len(data)>32000000: raise ValueError('oversized')
+                  matches={}
+                  schedules=collections.defaultdict(dict)
+                  with gzip.GzipFile(fileobj=io.BytesIO(data)) as f:
+                      for node in elements(f):
+                          if node.tag=='channel':
+                              key=norm(node.findtext('display-name') or '')
+                              if key in lookup: matches[node.get('id')]=lookup[key]
+                          elif node.tag=='programme' and node.get('channel') in matches:
+                              start=date(node.get('start',''))
+                              stop=date(node.get('stop',''))
+                              title=node.findtext('title')
+                              if start and stop and title and start<stop and now<stop and start<end:
+                                  schedules[node.get('channel')][start]=(stop,title)
+                  for k,shows in schedules.items():
+                      for ident in matches[k]-existing:
+                          if ident not in best or len(shows)>len(best[ident][1]): best[ident]=(service,shows)
+                  notes.append(f'{service}: {len(schedules)} matched source schedules')
+              except Exception as e: notes.append(f'{service}: {type(e).__name__}')
+          known={x.get('id') for x in root.findall('channel')}
+          for ident,(source,shows) in sorted(best.items()):
+              if ident not in known:
+                  ch=ET.Element('channel',id=ident)
+                  ET.SubElement(ch,'display-name').text=names[ident]
+                  root.insert(0,ch)
+              for start,(stop,title) in sorted(shows.items()):
+                  p=ET.SubElement(root,'programme',channel=ident,start=start.strftime('%Y%m%d%H%M%S +0000'),stop=stop.strftime('%Y%m%d%H%M%S +0000'))
+                  ET.SubElement(p,'title').text=title
+          tree.write('epg.xml',encoding='utf-8',xml_declaration=True)
+          covered=set(names)&(existing|set(best))
+          status=Path('usa-status.txt')
+          status.write_text(re.sub(r'Guide IDs matched: \d+',f'Guide IDs matched: {len(covered)} of {len(names)}',status.read_text())+'\n'+'\n'.join(notes)+'\n'+'\n'.join(names[i]+': '+(best[i][0] if i in best else 'existing guide' if i in existing else 'no listings') for i in sorted(names))+'\n')
+          PY
       - name: Publish playlist and guide to repository
         shell: bash
         run: |
