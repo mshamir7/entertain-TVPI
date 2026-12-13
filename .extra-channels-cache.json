@@ -1,0 +1,1382 @@
+{
+  "https://iptv.coldopen.dev/channels.m3u": [
+    [
+      "#EXTINF:-1 tvg-id=\"ABCNewsLive1.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png\" group-title=\"News - USA\",ABC News Live 1 (720p)",
+      "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master_4000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ABCNewsLive10.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png\" group-title=\"News - USA\",ABC News Live 10 (720p)",
+      "https://abcnews-streams.akamaized.net/hls/live/2023569/abcnewshudson10/master_4000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ABCNewsLive2.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png\" group-title=\"News - USA\",ABC News Live 2 (720p)",
+      "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master_4000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ABCNewsLive3.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png\" group-title=\"News - USA\",ABC News Live 3 (720p)",
+      "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master_4000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ABCNewsLive4.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png\" group-title=\"News - USA\",ABC News Live 4 (720p)",
+      "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master_4000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ABCNewsLive5.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png\" group-title=\"News - USA\",ABC News Live 5 (720p)",
+      "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master_4000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ABCNewsLive6.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png\" group-title=\"News - USA\",ABC News Live 6 (720p)",
+      "https://abcnews-streams.akamaized.net/hls/live/2023565/abcnewshudson6/master_4000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ABCNewsLive7.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png\" group-title=\"News - USA\",ABC News Live 7 (720p)",
+      "https://abcnews-streams.akamaized.net/hls/live/2023566/abcnewshudson7/master_4000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ABCNewsLive8.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png\" group-title=\"News - USA\",ABC News Live 8 (720p)",
+      "https://abcnews-streams.akamaized.net/hls/live/2023567/abcnewshudson8/master_4000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ABCNewsLive9.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png\" group-title=\"News - USA\",ABC News Live 9 (720p)",
+      "https://abcnews-streams.akamaized.net/hls/live/2023568/abcnewshudson9/master_4000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"AlJazeera.qa@Arabic\" tvg-logo=\"https://i.imgur.com/7bRVpnu.png\" group-title=\"News - International\",Al Jazeera (1080p)",
+      "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"AlJazeera.qa@English\" tvg-logo=\"https://i.imgur.com/7bRVpnu.png\" group-title=\"News - International\",Al Jazeera English (1080p)",
+      "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"AlJazeeraMubasher.qa\" tvg-logo=\"https://i.imgur.com/X80DQvF.png\" group-title=\"News - International\",Al Jazeera Mubasher (1080p)",
+      "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"AlJazeeraMubasher24.qa\" tvg-logo=\"https://i.imgur.com/LMCcIZ2.png\" group-title=\"News - International\",Al Jazeera Mubasher 24 (1080p)",
+      "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"AlJazeeraMubasherBroadcast2.qa\" tvg-logo=\"https://i.imgur.com/nJmi6G6.png\" group-title=\"News - International\",Al Jazeera Mubasher Broadcast 2 (1080p)",
+      "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"BloombergOriginals.us@US\" tvg-logo=\"https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png\" group-title=\"News - USA\",Bloomberg Originals (1080p)",
+      "https://bloomberg.com/media-manifest/streams/qt.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"BloombergTV.us@Asia\" tvg-logo=\"https://i.imgur.com/OuogLHx.png\" group-title=\"News - USA\",Bloomberg TV Asia (720p)",
+      "https://bloomberg.com/media-manifest/streams/asia.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"BloombergTV.us@AsiaLiveEvent\" tvg-logo=\"https://i.imgur.com/OuogLHx.png\" group-title=\"News - USA\",Bloomberg TV Asia Live Event (720p)",
+      "https://bloomberg.com/media-manifest/streams/asia-event.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"BloombergTV.us@Australia\" tvg-logo=\"https://i.imgur.com/OuogLHx.png\" group-title=\"News - USA\",Bloomberg TV Australia (270p)",
+      "https://bloomberg.com/media-manifest/streams/aus.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"BloombergTV.us@EMEALiveEvent\" tvg-logo=\"https://i.imgur.com/OuogLHx.png\" group-title=\"News - USA\",Bloomberg TV EMEA Live Event (720p)",
+      "https://bloomberg.com/media-manifest/streams/eu-event.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"BloombergTV.us@Europe\" tvg-logo=\"https://i.imgur.com/OuogLHx.png\" group-title=\"News - USA\",Bloomberg TV Europe (720p)",
+      "https://bloomberg.com/media-manifest/streams/eu.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"BloombergTV.us@LiveEvent\" tvg-logo=\"https://i.imgur.com/OuogLHx.png\" group-title=\"News - USA\",Bloomberg TV US Live Event (720p)",
+      "https://bloomberg.com/media-manifest/streams/us-event.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"BloombergTV.us@PoliticsLiveEvent\" tvg-logo=\"https://i.imgur.com/OuogLHx.png\" group-title=\"News - USA\",Bloomberg TV US Politics Live Event (720p)",
+      "https://bloomberg.com/media-manifest/streams/politics.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsBayArea.us\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/1/1a/Logo-cbsn-bayarea-1920x1080.jpg/revision/latest/scale-to-width-down/512\" group-title=\"News - USA\",CBS News Bay Area (720p)",
+      "https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsBoston.us\" tvg-logo=\"https://i.imgur.com/9un7R3N.png\" group-title=\"News - USA\",CBS News Boston (720p)",
+      "https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsChicago.us\" tvg-logo=\"https://i.imgur.com/qGbVQir.png\" group-title=\"News - USA\",CBS News Chicago (720p)",
+      "https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsColorado.us\" tvg-logo=\"https://i.imgur.com/2oyYwBw.png\" group-title=\"News - USA\",CBS News Colorado (720p)",
+      "https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsDetroit.us\" tvg-logo=\"https://i.imgur.com/cMels2Y.png\" group-title=\"News - USA\",CBS News Detroit (720p)",
+      "https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsLosAngeles.us\" tvg-logo=\"https://i.imgur.com/klULxMV.png\" group-title=\"News - USA\",CBS News Los Angeles (720p)",
+      "https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsMiami.us\" tvg-logo=\"https://i.imgur.com/DExbVa9.png\" group-title=\"News - USA\",CBS News Miami (720p)",
+      "https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsMinnesota.us\" tvg-logo=\"https://i.imgur.com/ubxwfMY.png\" group-title=\"News - USA\",CBS News Minnesota (720p)",
+      "https://cbsn-min.cbsnstream.cbsnews.com/out/v1/76518f06941246ba810c8d175600bf74/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsNewYork.us\" tvg-logo=\"https://i.imgur.com/bpc4v0u.png\" group-title=\"News - USA\",CBS News New York (720p)",
+      "https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsPhilly.us\" tvg-logo=\"https://i.imgur.com/FmtTbNY.png\" group-title=\"News - USA\",CBS News Philadelphia (720p)",
+      "https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CBSNewsPittsburgh.us\" tvg-logo=\"https://i.imgur.com/Un9IrUh.png\" group-title=\"News - USA\",CBS News Pittsburgh (720p)",
+      "https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"\" tvg-logo=\"\" group-title=\"News - International\",CBS News Texas (720p)",
+      "https://cbsn-dal.cbsnstream.cbsnews.com/out/v1/ffa98bbf7d2b4c038c229bd4d9122708/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"DW.de@Arabic\" tvg-logo=\"https://i.imgur.com/8MRNFb9.png\" group-title=\"News - International\",DW Arabic (1080p)",
+      "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"DW.de@English\" tvg-logo=\"https://i.imgur.com/8MRNFb9.png\" group-title=\"News - International\",DW English (1080p)",
+      "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"DW.de@Espanol\" tvg-logo=\"https://i.imgur.com/8MRNFb9.png\" group-title=\"News - International\",DW Espanol (1080p)",
+      "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"DW.de@Russian\" tvg-logo=\"https://i.imgur.com/8MRNFb9.png\" group-title=\"News - International\",DW Russian (1080p)",
+      "https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"AfricanewsFrench.fr\" tvg-logo=\"https://i.imgur.com/5UxU4zc.png\" group-title=\"News - International\",Africanews French (720p)",
+      "https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"France24.fr@Arabic\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png\" group-title=\"News - International\",France 24 Arabic (1080p)",
+      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"France24.fr@Spanish\" tvg-logo=\"https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png\" group-title=\"News - International\",France 24 Español (1080p)",
+      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-logo=\"https://i.imgur.com/u8N6uoj.png\" group-title=\"News - International\",France 24 French (1080p)",
+      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"CNAInternational.sg\" tvg-logo=\"https://i.imgur.com/xWglicB.png\" group-title=\"News - International\",CNA International (1080p)",
+      "https://mediacorp-videosbclive.akamaized.net/dd724cfb0e8e4cdc921bbc4ac94614bf/ap-southeast-1/6057994443001/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"NHKKishouSaigai.jp\" tvg-logo=\"https://i.imgur.com/oWKCBIz.png\" group-title=\"News - International\",NHK Kishou Saigai (360p) [Not 24/7]",
+      "https://newssimul-stream.nhk.jp/hls/live/2010561/nhknewssimul/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"Create.us\" tvg-logo=\"https://i.imgur.com/OIJTECP.png\" group-title=\"Entertainment\",Create (1080p)",
+      "https://create.lls.pbs.org/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"FNX.us\" tvg-logo=\"https://i.imgur.com/wcVntg7.png\" group-title=\"Entertainment\",FNX (1080p)",
+      "https://fnx.lls.pbs.org/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"WorldChannel.us\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/3/36/World_Channel_2023.svg\" group-title=\"Entertainment\",World Channel (1080p)",
+      "https://world.lls.pbs.org/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"24Horas.es\" tvg-logo=\"https://i.ibb.co/21sXZ3GT/24h.png\" group-title=\"Entertainment\",Canal 24 Horas (720p)",
+      "https://ztnr.rtve.es/ztnr/1694255.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"24HorasCanarias.es\" tvg-logo=\"https://i.ibb.co/21sXZ3GT/24h.png\" group-title=\"Entertainment\",Canal 24 Horas Canarias (720p)",
+      "https://ztnr.rtve.es/ztnr/5473142.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"24HorasCatalunya.es\" tvg-logo=\"https://i.ibb.co/21sXZ3GT/24h.png\" group-title=\"Entertainment\",Canal 24 Horas Catalunya (720p)",
+      "https://ztnr.rtve.es/ztnr/4952053.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"La1.es\" tvg-logo=\"https://i.ibb.co/MxJNPHsn/La-1.png\" group-title=\"Entertainment\",La 1 (720p)",
+      "https://ztnr.rtve.es/ztnr/1688877.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"La1Canarias.es\" tvg-logo=\"https://i.ibb.co/MxJNPHsn/La-1.png\" group-title=\"Entertainment\",La 1 Canarias (720p)",
+      "https://ztnr.rtve.es/ztnr/5190066.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"La1Catalunya.es\" tvg-logo=\"https://i.ibb.co/MxJNPHsn/La-1.png\" group-title=\"Entertainment\",La 1 Catalunya (720p)",
+      "https://ztnr.rtve.es/ztnr/3293681.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"La2.es\" tvg-logo=\"https://i.ibb.co/rfsr9PSh/La-2.png\" group-title=\"Entertainment\",La 2 (1080p)",
+      "https://ztnr.rtve.es/ztnr/1688885.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"La2Canarias.es\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_La_2_Canarias.png/960px-Logo_La_2_Canarias.png\" group-title=\"Entertainment\",La 2 Canarias (720p)",
+      "https://ztnr.rtve.es/ztnr/5468585.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"La2Catalunya.es\" tvg-logo=\"https://i.ibb.co/Lztt9rgr/La-2-Catalunya.png\" group-title=\"Entertainment\",La 2 Catalunya (720p)",
+      "https://ztnr.rtve.es/ztnr/3987218.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"RNEparatodos.es\" tvg-logo=\"https://i.ibb.co/dsgrWTP8/fast-rneaudioparatodos-nac.png\" group-title=\"Entertainment\",RNE para todos (720p)",
+      "https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TVEStar.es\" tvg-logo=\"https://i.ibb.co/j98NY8Mr/starcolor.png\" group-title=\"Entertainment\",TVE Star (576p)",
+      "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TVEStar.es@HD\" tvg-logo=\"https://i.ibb.co/j98NY8Mr/starcolor.png\" group-title=\"Entertainment\",TVE Star HD (1080p)",
+      "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"Rai4.it\" tvg-logo=\"https://i.imgur.com/sEY21rg.png\" group-title=\"Entertainment\",Rai 4 (576p)",
+      "https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=746966"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"RedBullTV.at\" tvg-logo=\"https://jiotvimages.cdn.jio.com/dare_images/images/Red_Bull_TV.png\" group-title=\"Sports - General\",Red Bull TV (1080p)",
+      "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRT1.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png\" group-title=\"Entertainment\",TRT 1 (1080p)",
+      "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRT3.tr\" tvg-logo=\"https://i.imgur.com/JrWFwBd.png\" group-title=\"Entertainment\",TRT 3 (720p)",
+      "https://tv-trt3.live.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTArabi.tr\" tvg-logo=\"https://i.imgur.com/dEfI2M9.png\" group-title=\"Entertainment\",TRT Arabi (1080p) [Not 24/7]",
+      "https://tv-trtarabi.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTAvaz.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png\" group-title=\"Entertainment\",TRT Avaz (720p)",
+      "https://tv-trtavaz.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTBelgesel.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png\" group-title=\"Entertainment\",TRT Belgesel (720p)",
+      "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTDiyanetCocuk.tr\" tvg-logo=\"https://i.imgur.com/8PmXz9t.png\" group-title=\"Entertainment\",TRT Diyanet Çocuk (720p)",
+      "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTEBAIlkokul.tr\" tvg-logo=\"https://i.imgur.com/CRBfZi4.png\" group-title=\"Entertainment\",TRT EBA Ilkokul (720p)",
+      "https://tv-e-okul00.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTEBALise.tr\" tvg-logo=\"https://i.imgur.com/vj2L2L2.png\" group-title=\"Entertainment\",TRT EBA Lise (720p)",
+      "https://tv-e-okul02.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTEBA.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png\" group-title=\"Entertainment\",TRT EBA Ortaokul (720p)",
+      "https://tv-e-okul01.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTHaber.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png\" group-title=\"Entertainment\",TRT Haber (720p)",
+      "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTKurdi.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png\" group-title=\"Entertainment\",TRT Kurdî (720p)",
+      "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTMuzik.tr\" tvg-logo=\"https://i.imgur.com/JgUzRH8.png\" group-title=\"Entertainment\",TRT Müzik (720p)",
+      "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTTurk.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png\" group-title=\"Entertainment\",TRT Türk (720p)",
+      "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTWorld.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png\" group-title=\"Entertainment\",TRT World (1080p) [Not 24/7]",
+      "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TRTCocuk.tr\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png\" group-title=\"Entertainment\",TRT Çocuk (720p)",
+      "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
+    ]
+  ],
+  "https://broadcastatlas.com/official.m3u": [
+    [
+      "#EXTINF:-1 tvg-id=\"23d40180-5276-461d-aff6-dfae578b923d\" tvg-name=\"24 Horas\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7b6ec128f0bccd13a2ff45f5c69d4197e983f48a8f228f45d24a4e75e84f7f25-256.webp\" group-title=\"News - International\",24 Horas",
+      "https://ztnr.rtve.es/ztnr/1694255.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"2b539c30-0923-4e62-bf5d-34ea1535a3da\" tvg-name=\"24 Horas Canarias\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7b6ec128f0bccd13a2ff45f5c69d4197e983f48a8f228f45d24a4e75e84f7f25-256.webp\" group-title=\"News - International\",24 Horas Canarias",
+      "https://ztnr.rtve.es/ztnr/5473142.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f73acf8c-b00c-4d22-8dd8-1e384bf921c5\" tvg-name=\"24 Horas Catalunya\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7b6ec128f0bccd13a2ff45f5c69d4197e983f48a8f228f45d24a4e75e84f7f25-256.webp\" group-title=\"News - International\",24 Horas Catalunya",
+      "https://ztnr.rtve.es/ztnr/4952053.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d17ca01d-b91b-4b6c-9b7b-ce8502dedba0\" tvg-name=\"30A Georgia Hollywood Review\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f303cf86356bc677e53dabf995d2da1b33e409974016d1335c6b6e9a0b688287-256.webp\" group-title=\"News - International\",30A Georgia Hollywood Review",
+      "https://30a-tv.com/gh.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"de904d58-91a4-4d06-b5d9-b8fbb6f73793\" tvg-name=\"30A Investment Pitch\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8c2205b4ada9696174241c09098d1bdd3c921d1d5f8a4f5b5321c7de5df53607-256.webp\" group-title=\"News - International\",30A Investment Pitch (30A Investment Pitch)",
+      "https://30a-tv.com/feeds/xodglobal/30atv.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"de904d58-91a4-4d06-b5d9-b8fbb6f73793\" tvg-name=\"30A Investment Pitch\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8c2205b4ada9696174241c09098d1bdd3c921d1d5f8a4f5b5321c7de5df53607-256.webp\" group-title=\"News - International\",30A Investment Pitch (30A Investment Pitch)",
+      "https://www.30a-tv.com/InvPit.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"fdd63b7e-428a-4359-a149-dfcb9c95bdf8\" tvg-name=\"30A Luxe Life Discovered\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/48feda787a80bb1fca16218f38c767e1a67fc2fc6b870a818b5c2090a10a02dc-256.webp\" group-title=\"Entertainment\",30A Luxe Life Discovered",
+      "https://30a-tv.com/feeds/vidaa/luxelife.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"dc4b3b80-e0d6-4edd-98ef-701d8f12e59e\" tvg-name=\"30A Ridiculous TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a0ebfe8ed3a3e288dd8103772c996e61fd8c4f1329e2288275b8dfd9a4339cbf-256.webp\" group-title=\"Entertainment\",30A Ridiculous TV",
+      "https://30a-tv.com/feeds/720p/63.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"9ab6509a-4156-46f4-8a83-45246ae6a541\" tvg-name=\"30A Sidewalks\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4c1f0b3927f07fdb92ba4faa37dc5c4f28374d52feda6642e0eb4080e0280090-256.webp\" group-title=\"Entertainment\",30A Sidewalks",
+      "https://30a-tv.com/sidewalks.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"8fa470d9-8a92-4b7f-be6c-bb1d84240dd2\" tvg-name=\"30A Television Channel\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c57fcbf822ca92ebf297d5545f6a4eadd1ba337af735c17558379fd98b31c9de.png\" group-title=\"Entertainment\",30A Television Channel",
+      "https://30a-tv.com/feeds/masters/30atv.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"3b885feb-21b5-44cd-936f-88e16bfdabd6\" tvg-name=\"936 ABC Hobart\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/be5689c5623f2752728f4fc0c0e26bcc238c38c4828fb84a78996ef4cee985cb-256.webp\" group-title=\"News - International\",936 ABC Hobart",
+      "https://streaming.abc-cdn.net.au/audio/hls/localhobart.m3u8?source=web"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"767905de-5b67-4e4e-9039-bb4ebc9f26a1\" tvg-name=\"ABC News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/87eb9c43955676236761355a4556f157fa6a7736d08656b51a36e41cde30dde6-256.webp\" group-title=\"News - International\",ABC News",
+      "https://abc-news-dmd-streams-1.akamaized.net/out/v1/abc83881886746b0802dc3e7ca2bc792/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"5e45e0f6-baae-41c0-ae46-68cfed06f64f\" tvg-name=\"Acces Direct\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/546819d21023f798e71d35602405c61791534f69e3b1e9f578b9852cdb888304-256.webp\" group-title=\"Entertainment\",Acces Direct",
+      "https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"e185eb87-5ab0-4ea7-813d-6d8e7e53b20e\" tvg-name=\"ACN TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/966106bd1b2007bf0bdab526412faedefe1add7a9cb206a289dacfa4f6d32012-256.webp\" group-title=\"News - International\",ACN TV",
+      "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"150e4154-a89d-4a43-bd0c-6aa9f1370a32\" tvg-name=\"Afghanistan International\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2b3ec06e1db78bbf47ed4786fa7ab69e3c1f1466b8dca2ff789d0d63149a7461-256.webp\" group-title=\"News - International\",Afghanistan International",
+      "https://hls.afintl.com/hls/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"92124486-e0a7-4f89-ba3e-11fb254122fa\" tvg-name=\"Afrik Info TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/30057ad7ccd91a220a8ed7ae1dd7228cf5297416186a1ab266151b7b19f5c323-256.webp\" group-title=\"News - International\",Afrik Info TV",
+      "https://kali.vdopanel.com:3119/hybrid/play.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"319e0ff7-1d35-4f1f-91fa-2554d6b0c6dd\" tvg-name=\"Aguacate TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ee7c5fdb733ad0fd567bc0d6ebe1f7feda0977cf5e63450d85e511fc47560709-256.webp\" group-title=\"Entertainment\",Aguacate TV",
+      "https://stream.aguacatetv.com:3949/hybrid/play.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"a37f2394-9b47-4c67-962f-96cafc7ba24b\" tvg-name=\"Al Arabiya Business\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/674298fd6b64339e909b2797c73dda28a1444921a2be0050157df4313a01d673-256.webp\" group-title=\"News - International\",Al Arabiya Business",
+      "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"40f9133d-a83c-4014-9785-407a1131ef23\" tvg-name=\"Al Arabiya FM\" tvg-logo=\"\" group-title=\"News - International\",Al Arabiya FM",
+      "https://fm.alarabiya.net/fm/myStream/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"cbf35582-d3fb-4696-80fc-181caa4f3459\" tvg-name=\"Al Arabiya Programs\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e96f32beb970a61a80c490ada51788eb37eb9175de165b66f3cd0377de9e2eed-256.webp\" group-title=\"News - International\",Al Arabiya Programs",
+      "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"6b3f02ca-a34f-4593-9475-e3a9a96519cc\" tvg-name=\"Al Masar TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f6e6fce4ad504dd68b6a3d8902286df8f722d37597250772a5fb41180ee4d7f6-256.webp\" group-title=\"News - International\",Al Masar TV",
+      "https://starmenajo.com/hls/almasar/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f0602b0b-2340-429e-8809-de6d25800dd0\" tvg-name=\"Al Najah News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/66a75bfd81499db2d972c659ca327ac33510ac43a6df627104b5f37866160ebb.png\" group-title=\"News - International\",Al Najah News",
+      "https://streaming.najah.edu:8443/hls/AlNajah.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f74e91c4-005c-44b1-ac31-3e396a36a3de\" tvg-name=\"Al-Manar\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d738b2de50fda58b024c67e50e875134c3df4215e7296ec483bb7c2b993840f1.png\" group-title=\"News - International\",Al-Manar",
+      "https://edge.fastpublish.me/live/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4800c888-e77f-407e-bd3c-3035ea6efd02\" tvg-name=\"Alarabiya\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ec3f294bedcf3dd37fd234ba910356a033e30305fcbe9a1c211e22d29f3db059.png\" group-title=\"News - International\",Alarabiya (Alarabiya)",
+      "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4800c888-e77f-407e-bd3c-3035ea6efd02\" tvg-name=\"Alarabiya\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ec3f294bedcf3dd37fd234ba910356a033e30305fcbe9a1c211e22d29f3db059.png\" group-title=\"News - International\",Alarabiya (Al Arabiya)",
+      "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f2265374-93a6-4cdc-864a-91f5f9306a19\" tvg-name=\"Almahriah TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8f3197530b631998fc0e40f9f169fcef3a09caa26ac99a17ef71db7ee28d243f-256.webp\" group-title=\"News - International\",Almahriah TV",
+      "https://starmenajo.com/hls/almahriah/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"c1b70848-eb42-4cd6-99cd-bc875e1d3e9d\" tvg-name=\"Alzarga TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0086bd73b83e43b130d1ea080b6a16d9615a4cdda655cde2f65cb3945b5f12ec.png\" group-title=\"News - International\",Alzarga TV",
+      "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"627ccaaa-3618-4ee5-be86-4a5abc8f57c5\" tvg-name=\"Amu TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/35e0fea4f4dbad7004802b322983091d038a22b3f68f195f35efc72f6cddabd8-256.webp\" group-title=\"News - International\",Amu TV",
+      "https://jmc-live.ercdn.net/amutv/amutv.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b7c47992-919b-4d62-890f-d5da7f222fa2\" tvg-name=\"Antena 1 Açores (Portugal)\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/93e571245902327bfe2adf6de42ae677d0ef2c8bdeb4ee3e481e66eac1f618a2-256.webp\" group-title=\"News - International\",Antena 1 Açores (Portugal)",
+      "https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"765b303c-515b-42c5-854f-fd5f5f206720\" tvg-name=\"Antena 1 Madeira (Portugal)\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0dfc49a618c24a774a40e5943162aaf0d2ef5264904699f3ef92ea0c0c666bb5-256.webp\" group-title=\"News - International\",Antena 1 Madeira (Portugal)",
+      "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4d0f6cdc-7fbe-450a-ba7d-a49ac1758f55\" tvg-name=\"Antena 3 Constanta\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/62947c08d4ed6533b1fdfb4497b201bcc763bc629c89721e52e19ae010aa2da4-256.webp\" group-title=\"News - International\",Antena 3 Constanta",
+      "https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"9c8a8e69-107a-49ed-8488-c5552502f22b\" tvg-name=\"Antena Monden\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/236fd657a027235e6cd1fe2fb9d838bc9fcc8d9d7bf62df4d4e4dc2260ea003a-256.webp\" group-title=\"Entertainment\",Antena Monden",
+      "https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"5560dcfd-842a-4983-83ca-0d1ca0b3e7a6\" tvg-name=\"Antxeta irratia\" tvg-logo=\"\" group-title=\"News - International\",Antxeta irratia",
+      "https://streaming.antxetamedia.eus:8443/antxeta1"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"6b7e3b67-75ce-4ba8-97dd-ad30d4fb0a87\" tvg-name=\"Äripäeva Raadio\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d202b4fec1727514931bd1014350abd1498d547d6b93004ce848ab56c75b82d2.ico\" group-title=\"News - International\",Äripäeva Raadio",
+      "https://www.aripaev.ee/raadio/stream.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"6facbe38-41b3-47f1-9e35-b823321a7ca6\" tvg-name=\"Asharq News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/252a5ff854cb541ed1625b6035a7b48c8fb309fe502c0f3f383ba6e37958d439-256.webp\" group-title=\"News - International\",Asharq News",
+      "https://live-news.asharq.com/asharq.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"96235db5-11a2-4896-8106-24ecd63ecd02\" tvg-name=\"Astra TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4955ec113806f527c2941315453a6cb2003d2fe2999397c5a429b051982fc576.png\" group-title=\"News - International\",Astra TV",
+      "https://server.gointernet.gr/live/livestream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"972f9157-ee92-4549-b21e-c9175582ece3\" tvg-name=\"Atacama Noticias\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9b26879abe0289bfe9babea1c668023d55e1b4d03da5abc894054244d3e8689c-256.webp\" group-title=\"News - International\",Atacama Noticias",
+      "https://v2.tustreaming.cl/atacamanoticias/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d91fc30f-a364-4f64-9b25-17ccb6cd2947\" tvg-name=\"Atlantic TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9b8ebcc42dc522931c98fa09a7ab1b9bda7c14fa688d336a9cf63532dfd4d89f-256.webp\" group-title=\"Entertainment\",Atlantic TV",
+      "https://trinicricket.com/hls/0/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"dfd25d0c-2d95-44b5-b092-76f173cbcaaa\" tvg-name=\"Atlantico Television\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8013bdc29acae9bd1dd7724bef801e2b3351948346ac771e2964599e82b03a57-256.webp\" group-title=\"News - International\",Atlantico Television",
+      "https://live.atlanticotelevision.com/hls/hi/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"0cc9e811-3eb5-43de-a0a7-9411a0bc52ed\" tvg-name=\"Baku.TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9b9c12cd33a99ce4c2d030fa3774d68d83b3493d0dee6393773db5a711dd4f65-256.webp\" group-title=\"News - International\",Baku.TV",
+      "https://rtmp.baku.tv/hls/bakutv.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"372904ac-6117-4938-86ce-e2668a11939e\" tvg-name=\"BFM Business\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fb9793a90b8e5ca3f3797a307513b60ced654061609c7f41457ad9eb2b340dbb-256.webp\" group-title=\"News - International\",BFM Business",
+      "https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"cf2c83b3-17f0-42aa-95e7-3fa4e4339ed7\" tvg-name=\"BFM Lyon\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/153b3592daf60b26804b11cc337b6a51350b8bf071f7d626e257dfe65162c130-256.webp\" group-title=\"News - International\",BFM Lyon",
+      "https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"a4724206-f2b7-401a-9dea-bf9c2594dfb1\" tvg-name=\"BFM TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f7beae9e7bfe3de84ef6fca797aea5f6941afb97719717eba5d1d25a3a783381-256.webp\" group-title=\"News - International\",BFM TV",
+      "https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"1c80cba3-02f7-42a0-85f2-2681e51033e4\" tvg-name=\"Bialogardzka Telewizja Kablowa\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d6e3cc068a5f45b5872c765feb89158dac19d58989945947a7ed94d8fe85fcac.png\" group-title=\"Entertainment\",Bialogardzka Telewizja Kablowa",
+      "https://bsmbialogard.pl/live/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"fac1823d-59dd-4dc6-a500-f2688fb70963\" tvg-name=\"Bizz TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1df65af49b0e8cca37e85588b464f2c6505bc66b87d4dfb8cc62a79ae3b12bd2-256.webp\" group-title=\"Entertainment\",Bizz TV",
+      "https://stream.bizzmedia.biz/bizz_tv/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"961c46d8-2602-4e37-ad3c-121cbe10f8b3\" tvg-name=\"Bloomberg Originals\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7e311b57fd90625773db9f2336d8ae3bb702cbe34cab55eb0b9c8f5ce5a94152-256.webp\" group-title=\"News - International\",Bloomberg Originals",
+      "https://bloomberg.com/media-manifest/streams/qt.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ded5da95-9ee2-418e-a247-b3248a4c705e\" tvg-name=\"Bloomberg TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cef0a18c3d358beb88a263b01939fd7c741a74326b9458ca736d4033295bdb3e-256.webp\" group-title=\"News - International\",Bloomberg TV",
+      "https://bloomberg.com/media-manifest/streams/us.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"c6c962de-cd02-47ae-ad94-13af4330428c\" tvg-name=\"Bloomberg TV — +\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1899b2c4669f70f0a4178da40b4bdc5ead1b4a7dcb559c15e4707d29388ac532-256.webp\" group-title=\"News - International\",Bloomberg TV — +",
+      "https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"814dfd35-2aac-421e-8b2f-2bf0c76c411b\" tvg-name=\"Bloomberg TV — Asia\" tvg-logo=\"\" group-title=\"News - International\",Bloomberg TV — Asia",
+      "https://bloomberg.com/media-manifest/streams/asia.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"a559fb2c-0188-496c-b804-aa71a85ce7db\" tvg-name=\"Bloomberg TV — Asia Live Event\" tvg-logo=\"\" group-title=\"News - International\",Bloomberg TV — Asia Live Event",
+      "https://bloomberg.com/media-manifest/streams/asia-event.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"3c5b9ba8-2ce6-42fa-88c8-820b3586d3d2\" tvg-name=\"Bloomberg TV — Australia\" tvg-logo=\"\" group-title=\"News - International\",Bloomberg TV — Australia",
+      "https://bloomberg.com/media-manifest/streams/aus.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"76ac3e1f-8a82-4c21-b422-a7317674c6f2\" tvg-name=\"Bloomberg TV — EMEA Live Event\" tvg-logo=\"\" group-title=\"News - International\",Bloomberg TV — EMEA Live Event",
+      "https://bloomberg.com/media-manifest/streams/eu-event.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"40b679c1-6802-4580-a81a-9223bd85bcb8\" tvg-name=\"Bloomberg TV — Europe\" tvg-logo=\"\" group-title=\"News - International\",Bloomberg TV — Europe",
+      "https://bloomberg.com/media-manifest/streams/eu.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d02a2422-43ae-4f1e-894e-6e840dfe27de\" tvg-name=\"Bloomberg TV — Live Event\" tvg-logo=\"\" group-title=\"News - International\",Bloomberg TV — Live Event",
+      "https://bloomberg.com/media-manifest/streams/us-event.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"99e107a6-0726-47e2-8356-0e86c6dfa7e1\" tvg-name=\"Bloomberg TV — Politics Live Event\" tvg-logo=\"\" group-title=\"News - International\",Bloomberg TV — Politics Live Event",
+      "https://bloomberg.com/media-manifest/streams/politics.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"e0536f77-5035-48d4-9215-3d9cc137d70e\" tvg-name=\"BNR Nieuwsradio\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/caa8b532a7db90ec3677d22c3d9f96205e2957f652d5d5969c22a44779b90cb3.png\" group-title=\"News - International\",BNR Nieuwsradio",
+      "https://stream.bnr.nl/bnr_mp3_128_20"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"20385abf-ce34-467a-9eb6-83339dfc8a81\" tvg-name=\"Bonce TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9f95aeab0a7cb0953fbd4a12e97896c2746ad2cef2aebe9f373000862f141f82-256.webp\" group-title=\"Entertainment\",Bonce TV",
+      "https://seswa.bonce.tv/hls/bonceswa.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"239111c7-0bbe-4644-8182-c3cb6339a116\" tvg-name=\"Botflix News Network\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7a43830dca65e2f4615d8763816619ad3f20b91b3a33a9409d8f9fc0cf1f87c5.webp\" group-title=\"News - International\",Botflix News Network",
+      "https://hls.botflix.tv/bnn/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bcef6ffc-670d-40b9-80b9-1ae6a4cbf1c7\" tvg-name=\"BTB Info\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/416a23b0c6560203acc63c4d5f41102baabbcaf45dde039284d2cc3889c48f1f-256.webp\" group-title=\"News - International\",BTB Info",
+      "https://panel.btb.j00r.us/memfs/928cfb64-fed7-4c27-9937-f5ad72d9d73c.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"8c892f54-01e9-466e-933b-ec98bc74a4aa\" tvg-name=\"Buendia TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/32f1d8de638abcc4a445b99b67709c2836f05fe77795094d06e36e49e2b336cb-256.webp\" group-title=\"News - International\",Buendia TV",
+      "https://novacasthd.com/hls/buendiamundo/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d676c1bf-b828-42cf-8ccf-2296c4dde7fb\" tvg-name=\"Canal Guapa\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3febd282d55ae63b172a86f5b35645e72294a73e113daf63e1e5dfb8b4302542-256.webp\" group-title=\"Entertainment\",Canal Guapa",
+      "https://guapa-live.argosworkspace.com/guapa/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d0742e09-e6d9-4b99-948a-361af4e08190\" tvg-name=\"Canal I\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/548cb11b2aea83c840dd96264ab9b897fff2a9432ca49c3a9790e5a94e9efc4e-256.webp\" group-title=\"News - International\",Canal I",
+      "https://streaming.canal-i.com/canal-i/live/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"8cbdc2ee-cc38-42d3-b4c0-a3c37b1d4f74\" tvg-name=\"Canal Pulpo TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2cd06e0210fe84f308edceaac21f602f3ebd0ba5e74a25b41413fe8414ab925a-256.webp\" group-title=\"Entertainment\",Canal Pulpo TV",
+      "https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"9c649d46-14ca-43bf-85f9-5cea9685d764\" tvg-name=\"CBS News 24/7\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ff283ee2b720ed128da7fbf74fc1d86be3fad3b243662418c4b73a3e8dee2655-256.webp\" group-title=\"News - International\",CBS News 24/7 (CBS News 24/7)",
+      "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"9c649d46-14ca-43bf-85f9-5cea9685d764\" tvg-name=\"CBS News 24/7\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ff283ee2b720ed128da7fbf74fc1d86be3fad3b243662418c4b73a3e8dee2655-256.webp\" group-title=\"News - International\",CBS News 24/7 (CBS News 24/7)",
+      "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4c5f5b67-137b-452b-ac6f-28d2cc86f0af\" tvg-name=\"CFTR City News 680 Toronto, ON\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/223cf2a206fa525a6e488a8b800b3cf15218817d9377caa00c1bbcc9786c28b6.png\" group-title=\"News - International\",CFTR \"City News 680\" Toronto, ON",
+      "https://rogers-hls.leanstream.co/rogers/tor680.stream/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"a1882ed0-22a1-4046-9587-f1947c73c6b4\" tvg-name=\"Channel8\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a16568117b895a8b580b0392c3835c0b6db2c21d22de8c0983ed92e40432b0cc-256.webp\" group-title=\"News - International\",Channel8",
+      "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"58dfbcee-422b-429a-a114-aa44bc03fcdd\" tvg-name=\"Cheddar News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a3c7499313097d44465fd46ec7e45f993882ecc96f37225f084a1d79eca836f5-256.webp\" group-title=\"News - International\",Cheddar News",
+      "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"8a142d2a-35af-4e12-8413-130eee826e23\" tvg-name=\"Cinerama Television\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/67344748888b0b0993895e73196ea160b2fc335deb1267e0db3a7011a33d18e5-256.webp\" group-title=\"Entertainment\",Cinerama Television",
+      "https://tv.cineramatvbo.com/hls/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b7e3b7d9-5280-4b60-a8aa-dba58a08e3a9\" tvg-name=\"CNBC Arabiya\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/467a5d748518d633438c83ab1e68470087d4f85dd089e22355bd8bb8e6181374.svg\" group-title=\"News - International\",CNBC Arabiya",
+      "https://cnbc-live.akamaized.net/cnbc/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b15c326b-1b53-4eb5-a9a0-362e0aec62e2\" tvg-name=\"CNN Indonesia\" tvg-logo=\"\" group-title=\"News - International\",CNN Indonesia",
+      "https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"36d90add-76ef-43a6-9abf-c4065f73a409\" tvg-name=\"CNR-1 中国之声\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5735bd6b170ff2f04263fb877e747be575e5146e1ef7de8acdb421da273b75bc-256.webp\" group-title=\"News - International\",CNR-1 中国之声",
+      "https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8?wsSession=28e11e3debee46427a9d53dc-174908087306150&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"58416d7e-d814-4e14-b864-4c83d1641bfa\" tvg-name=\"Comedy Play\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6fd9bae1546fc021a42e6270730495ccc7108d7936fd35212d3ce88418630ed6-256.webp\" group-title=\"Entertainment\",Comedy Play",
+      "https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"1ec65787-1d32-4e7c-83fc-0a94ed9abb49\" tvg-name=\"Conecta2TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/79ce5edaa4fa2261130fa11f12a21fbf6ccd097f5a9ec4f83fc254fee3947e67-256.webp\" group-title=\"News - International\",Conecta2TV",
+      "https://live.obslivestream.com/conecta2/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d7802c7a-e023-4826-974e-8cb78171635d\" tvg-name=\"Dabanga TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ce43440be229f47243e891d9711e155d0c0d47d2db099f8d9c9ee395353801ab-256.webp\" group-title=\"News - International\",Dabanga TV",
+      "https://hls.dabangasudan.org/hls/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"552d33b2-bcbc-44d7-b4b5-956d707f6019\" tvg-name=\"Deutschlandfunk | DLF | MP3 128k\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ce6c03af4aa3c410131e7eceb0f3d5b1a242b42b6169f065a5ca47a79faec2f3.png\" group-title=\"News - International\",Deutschlandfunk | DLF | MP3 128k",
+      "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"1f0784d1-9ea2-45e2-9599-24ac7e91a569\" tvg-name=\"Dotto TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c1f1bf22cb714ebd1aa1f599c6de433c44f8a41d1839c19a4134abfb2bc1c803-256.webp\" group-title=\"News - International\",Dotto TV",
+      "https://live.dottotv.ro/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"af259ba0-eca9-4b6d-b895-da376a823d4c\" tvg-name=\"DT Play\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d7658daa3421927b4ea21c2098f4541a00989b1c27067f8ad32d6950cda9c6f0.png\" group-title=\"Sports - General\",DT Play",
+      "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bcd138b4-8b68-4346-9d03-cdbe6de50673\" tvg-name=\"Dunya News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d6268ef29b84d077ead4d9a49afe2b9517de348a35e1d2f36cf5e8a6dfdaa925.png\" group-title=\"News - International\",Dunya News (Dunya News (INT Feed))",
+      "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bcd138b4-8b68-4346-9d03-cdbe6de50673\" tvg-name=\"Dunya News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d6268ef29b84d077ead4d9a49afe2b9517de348a35e1d2f36cf5e8a6dfdaa925.png\" group-title=\"News - International\",Dunya News (Dunya News (INT Feed))",
+      "https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"fb2418d0-5887-49d2-91ad-d68b1977bafa\" tvg-name=\"Dunya News UK\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8f5576b53804b5b609fcc813f0641ac4605750cf2e73fe160ae50d011301fb62.png\" group-title=\"News - International\",Dunya News UK",
+      "https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b36ec9ae-b4ae-4e7d-8855-12deb48da744\" tvg-name=\"DW English HD\" tvg-logo=\"\" group-title=\"News - International\",DW English HD",
+      "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"3bb43593-7415-4f92-bf0a-613113e0b686\" tvg-name=\"Ecotel TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e89ed87c8ee0cf0b8fed696922229642d263353bd0f2314e42ef3c768a72c467.png\" group-title=\"News - International\",Ecotel TV",
+      "https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"61678136-1821-47b7-9f9b-e2c9bc2f5583\" tvg-name=\"Edessa TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1d35f253f157b42325cbfe245b446bfaaee4548698b5b2661e1c7bad5af1ea22.png\" group-title=\"Entertainment\",Edessa TV",
+      "https://canli.edessatv.com/hls/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ec51a485-ec67-4ffa-b596-50455caf10ae\" tvg-name=\"El Centro TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/dbaae51aa45f9cc684a52e897c20f82b43c850c14f0b5ced857290fc4b9494f4-256.webp\" group-title=\"News - International\",El Centro TV",
+      "https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"1b97a2a7-5bd7-4fc1-888c-ff5275baebec\" tvg-name=\"eldo.TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fb3741552a81bccfa0fe34eea0b2eea524cb170bef41801a87d88d2fcd05af93.png\" group-title=\"Entertainment\",eldo.TV",
+      "https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"e1b40468-6bb5-4363-a8be-0488952ac409\" tvg-name=\"Elyssa TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3cc4c0c5e9a4c2db0cc7c9c7b1e2cddf554de529ad8384a09da99166e7e626d1-256.webp\" group-title=\"News - International\",Elyssa TV",
+      "https://tv.elyssatv.com/live/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"2f1e83fe-a4f9-443f-917c-7583bac2d41f\" tvg-name=\"ETV+\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3a5aa23883453b3b235e7d590ec79b00c41c2040206bba7e18bf0644e63772bb-256.webp\" group-title=\"Entertainment\",ETV+",
+      "https://sb.err.ee/live/etvpluss.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"346c0ff9-8dd7-449c-bf02-8575be4ba456\" tvg-name=\"Filinfo TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/25969d81dd6c07bf2d1223f540784fbe78ee5c592735a52046c32a9fe8c3beb2-256.webp\" group-title=\"News - International\",Filinfo TV",
+      "https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"e6d7ef3a-907b-427d-a500-d1805e301d6c\" tvg-name=\"FINTECH.TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d4444fe82b324c66ee31250010745a54f735e8a7d7306fc512532efd979e4bfe-256.webp\" group-title=\"News - International\",FINTECH.TV",
+      "https://ftv247iovescdn1.fintech.tv/hls/main.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ba3818e6-93bf-4ce3-a891-3181090b1780\" tvg-name=\"First India News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1f12132b93690029b30f870d73b5d856bdc9981b3d2fb97b3f79d4fcfb09bc2b-256.webp\" group-title=\"News - International\",First India News",
+      "https://xlbor37ydvaj-hls-live.wmncdn.net/firstindianewstv1/live.stream/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f4d3904a-ac1d-495c-b810-c84dc9f16f1b\" tvg-name=\"For You TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d97939f5be60b82d3e55c6beb25ac0479fdadf552930865d88c3d34466706d14-256.webp\" group-title=\"News - International\",For You TV",
+      "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"15da0347-785c-4c29-81b4-79a6b6a3a88f\" tvg-name=\"Fox Weather\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0bb8ccdaa5d985fa30986eecf930e893babbb8a4d11df9895a9cb9646975209f-256.webp\" group-title=\"News - International\",Fox Weather",
+      "https://247wlive.foxweather.com/stream/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bb16ed79-d981-4138-be6e-739a4b54bc80\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
+      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_2300.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bb16ed79-d981-4138-be6e-739a4b54bc80\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
+      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_2300.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bb16ed79-d981-4138-be6e-739a4b54bc80\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
+      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_900.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bb16ed79-d981-4138-be6e-739a4b54bc80\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
+      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_900.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bb16ed79-d981-4138-be6e-739a4b54bc80\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
+      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_500.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bb16ed79-d981-4138-be6e-739a4b54bc80\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
+      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_500.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bb16ed79-d981-4138-be6e-739a4b54bc80\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
+      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bb16ed79-d981-4138-be6e-739a4b54bc80\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
+      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"339d5112-04fd-4943-8fb8-1472ab316500\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
+      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_2300.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"339d5112-04fd-4943-8fb8-1472ab316500\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
+      "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_2300.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"339d5112-04fd-4943-8fb8-1472ab316500\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
+      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_900.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"339d5112-04fd-4943-8fb8-1472ab316500\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
+      "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_900.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"339d5112-04fd-4943-8fb8-1472ab316500\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
+      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_500.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"339d5112-04fd-4943-8fb8-1472ab316500\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
+      "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_500.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"339d5112-04fd-4943-8fb8-1472ab316500\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
+      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"339d5112-04fd-4943-8fb8-1472ab316500\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
+      "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f40d85c9-b3f9-4c39-b085-5118c1c1dfc6\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
+      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f40d85c9-b3f9-4c39-b085-5118c1c1dfc6\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
+      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f40d85c9-b3f9-4c39-b085-5118c1c1dfc6\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
+      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f40d85c9-b3f9-4c39-b085-5118c1c1dfc6\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
+      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f40d85c9-b3f9-4c39-b085-5118c1c1dfc6\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
+      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_500.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f40d85c9-b3f9-4c39-b085-5118c1c1dfc6\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
+      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_500.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f40d85c9-b3f9-4c39-b085-5118c1c1dfc6\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
+      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f40d85c9-b3f9-4c39-b085-5118c1c1dfc6\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
+      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b23132b1-368a-4450-96cc-e83b79fa2ff5\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
+      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_2300.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b23132b1-368a-4450-96cc-e83b79fa2ff5\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
+      "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_2300.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b23132b1-368a-4450-96cc-e83b79fa2ff5\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
+      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_900.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b23132b1-368a-4450-96cc-e83b79fa2ff5\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
+      "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_900.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b23132b1-368a-4450-96cc-e83b79fa2ff5\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
+      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_500.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b23132b1-368a-4450-96cc-e83b79fa2ff5\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
+      "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_500.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b23132b1-368a-4450-96cc-e83b79fa2ff5\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
+      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b23132b1-368a-4450-96cc-e83b79fa2ff5\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
+      "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"581ef69d-8237-4ad4-b8e7-88a23ecb2200\" tvg-name=\"France Info\" tvg-logo=\"https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png\" group-title=\"News - International\",France Info",
+      "https://stream.radiofrance.fr/franceinfo/franceinfo_hifi.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b57fde4b-2163-441a-8567-a599c1a4bfcb\" tvg-name=\"France Inter\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a46f1a724a721c5cd7e86e7a9dd92af9b854b02ce352cb56fa78f61b8c25c301.svg\" group-title=\"News - International\",France Inter",
+      "https://icecast.radiofrance.fr/franceinter-hifi.aac"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d2cea707-da6a-4207-9c11-c385f05a1eac\" tvg-name=\"fuego stereo 101.9 santa marta\" tvg-logo=\"\" group-title=\"News - International\",fuego stereo 101.9 santa marta",
+      "https://fuegostereo.com/stream"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"978b5ea1-9029-4a91-98d9-49623b6a2184\" tvg-name=\"GalaxiATeVe\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/65dbb21127e3b8936d775d9716cfa4e35257b7e61a90a8ef7ef7f8a80213ff65-256.webp\" group-title=\"Entertainment\",GalaxiATeVe",
+      "https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"be452b4c-29ff-4518-abf3-2a5595d1dc2e\" tvg-name=\"Galaxy TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4d913b31c3417f44a2ef40a7ca18363575928740e0bb3a63bbe7e13e221a0352-256.webp\" group-title=\"News - International\",Galaxy TV",
+      "https://www.galaxytvonline.com/hls/flip/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"03256e27-252b-4ba3-821d-f921792a343f\" tvg-name=\"Global Export FM\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c8fb11e514f2de71489860017df2b49685cbd2f9de1dacd489b6f1b8e6bf7132.png\" group-title=\"News - International\",Global Export FM",
+      "https://radio.globalexport.ee/stream.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"71c438cd-21b2-4d1e-937e-48e595a33142\" tvg-name=\"GS TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4573ac2d6930257d11c2b8dc1a186c3824e047d98e8f037b80677ad3f42f8205-256.webp\" group-title=\"News - International\",GS TV",
+      "https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f85d6a75-3f76-40c1-b5de-5b10b6a36b50\" tvg-name=\"Hai Phong FM 102.2\" tvg-logo=\"\" group-title=\"News - International\",Hai Phong FM 102.2",
+      "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"fbc0db7b-dfdd-4aef-ba07-ed722f5f0a02\" tvg-name=\"Hamdard TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/69f1b00325f5d04826ef2f1338e53106d01725b309e44d5546286a53b3af1d17-256.webp\" group-title=\"News - International\",Hamdard TV",
+      "https://tv.hamdardtv.com/hamdard/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"0db780f6-9a59-4e2b-8332-46fccb4a4597\" tvg-name=\"Hindi Khabar\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d69ae8b66eccd083b30c78b50b7d06490896c5ff3f0eac2ee081ce7981f894ea.png\" group-title=\"News - International\",Hindi Khabar",
+      "https://stream.ottlive.co.in/hindikhabar/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d8ca88e9-2c02-4332-8e77-222df6040db1\" tvg-name=\"HNN 24x7\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/31f674adee159f6a40ac7feeccf433001d40a26cae50169502b6bad383245a49-256.webp\" group-title=\"News - International\",HNN 24x7",
+      "https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"dda12819-7e86-4abb-87c5-e9cfca14856a\" tvg-name=\"hr-iNFO (128k)\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/84ccaff1091cd2c59aea1c144aaf2853f90ee12945576ed98f9e936c045f8eb2.ico\" group-title=\"News - International\",hr-iNFO (128k)",
+      "https://dispatcher.rndfnk.com/hr/hrinfo/live/mp3/high"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4b8e06ba-9ece-49be-a03c-2b7a9b3f2d55\" tvg-name=\"i24NEWS Arabic\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d27c851b632538dc429e7b094eb58360477054c93c8fb0277dfb7d8d9923ee88-256.webp\" group-title=\"News - International\",i24NEWS Arabic",
+      "https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"5d60534f-cca5-4bec-9c6d-4ae7882965d4\" tvg-name=\"i24NEWS English World\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d27c851b632538dc429e7b094eb58360477054c93c8fb0277dfb7d8d9923ee88-256.webp\" group-title=\"News - International\",i24NEWS English World",
+      "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"0feee23d-032a-4d5d-8120-ecf1fdc1ee0d\" tvg-name=\"i24NEWS French\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d27c851b632538dc429e7b094eb58360477054c93c8fb0277dfb7d8d9923ee88-256.webp\" group-title=\"News - International\",i24NEWS French",
+      "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"834e0e32-293f-46e2-b5ec-fbff27a2d0b6\" tvg-name=\"i24NEWS Hebrew\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0e7390de52d2098ec8046142b63af32c30cee9d6d5afb44411acb536c792c0a2.png\" group-title=\"News - International\",i24NEWS Hebrew",
+      "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"10b0818e-510b-4466-8a89-5d3607692142\" tvg-name=\"IBC 24\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2b25db2d4e6dc98e5c1a0c3bafb8a601748ab7c0f5dc6f59221804207df363b3-256.webp\" group-title=\"News - International\",IBC 24",
+      "https://ott-prasar.ibc24.in/livestream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"0a2ca093-a890-4e35-92b8-bbc157c308c7\" tvg-name=\"ICN Digital\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b4b7a3853e26afea2a46bf79853cc73ab9bc29e787de5fe418e0631a2a499e45-256.webp\" group-title=\"News - International\",ICN Digital",
+      "https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b1960878-8ff1-444e-8037-1d670d50d191\" tvg-name=\"iHypnosis TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/559a472ba097988947f9c4a73f683965a4bbed55ab26c11cb074b3c4ad8d1abb-256.webp\" group-title=\"Entertainment\",iHypnosis TV",
+      "https://tv.ihypnosis.org.uk/live/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"6e9d5ae7-28c2-4b2b-88b9-b4a00e1eb494\" tvg-name=\"In Puii Mei\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ed4587232fd29381655f7aca181220e8a4b005d77ff4e0cea58f99ee28931df9-256.webp\" group-title=\"Entertainment\",In Puii Mei",
+      "https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"fdfc8809-296a-43b7-9f22-621055773e95\" tvg-name=\"INH 24x7\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0b256406545bbbe39bef4a2cfd13761c0cbb626763cfa53fec3ee23b081e1e5e-256.webp\" group-title=\"News - International\",INH 24x7",
+      "https://7epd6o8edk9b-hls-live.wmncdn.net/inh24/live.stream/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"7ad84176-c565-494b-aef7-bb9034d6ee06\" tvg-name=\"Inter TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/951cc8990cb990b917a255e6d06e22c402ca6c75cb6809ac41b49595bef21408-256.webp\" group-title=\"Entertainment\",Inter TV",
+      "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"5f650b11-c327-4987-a2b1-89956387f2a3\" tvg-name=\"IPR News Stream\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f91db9f132515d638af79ab8cc938724f2a3c131c1205678cfc42509f194798d.png\" group-title=\"News - International\",IPR News Stream",
+      "https://news-stream.iowapublicradio.org/News.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"26d49a87-804e-44de-a893-a5901896197c\" tvg-name=\"IraneFarda TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fbb86b366406778f30b0f5a56130ad652274e83a41b574e234355cee46d209fd-256.webp\" group-title=\"News - International\",IraneFarda TV",
+      "https://iranefardalive.com/stream/live.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"397349fc-aafd-4c1e-aa54-e3c6c40ad1e4\" tvg-name=\"iRoast\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4ac45fd597ffda1cdb9a7edc6e094842afbd32dd9172117de3faa41fbc6750ae-256.webp\" group-title=\"Entertainment\",iRoast",
+      "https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"7313535a-fc9e-4d86-a0a1-54592358d2eb\" tvg-name=\"iUmor\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4c48b9b7c0f9592e0ddf1a120a54372d3c6828aaccca37c6bd1cf2775f09a119-256.webp\" group-title=\"Entertainment\",iUmor",
+      "https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"9e70ed8c-3a66-4115-94cc-049868d72124\" tvg-name=\"JČ1 - Televize jižní Čechy\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c9823fda6cd3cfdbad8454f5464d3bf3075a6bcf498c9935af72330368de594e.ico\" group-title=\"News - International\",JČ1 - Televize jižní Čechy",
+      "https://stream.jc1.cz/hls/jc1.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"519d7dd1-d12f-41ee-862b-c513eb7d622a\" tvg-name=\"Jingmen Comprehensive News Channel\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0d958c13971045c35755352eb0123e4234cdee868c1d9c1230986948737f808c-256.webp\" group-title=\"News - International\",Jingmen Comprehensive News Channel",
+      "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"2a736223-0f74-4aa9-a6b6-fc915a6d0354\" tvg-name=\"KCRW News 24 (AAC)\" tvg-logo=\"https://www.kcrw.com/++theme++kcrw.theme/icons/apple-touch-icon.png\" group-title=\"News - International\",KCRW News 24 (AAC)",
+      "https://streams.kcrw.com/news24_aac"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ed6a3d09-518d-4979-81bc-9c87df54555f\" tvg-name=\"KCRW NEWS24\" tvg-logo=\"https://www.kcrw.com/++theme++kcrw.theme/icons/apple-touch-icon.png\" group-title=\"News - International\",KCRW NEWS24",
+      "https://streams.kcrw.com/news24_mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"28368a66-8ec1-48e0-a17a-083d741d0553\" tvg-name=\"KDVS Davis\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9988c1d2ddd69cd3f0d165949e70a9d1b3a69a5dfbc38610c96a5175ceca55b9.ico\" group-title=\"News - International\",KDVS Davis",
+      "https://archives.kdvs.org/stream"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"64d3ea8e-4ff8-46c8-82a2-1403eb93a6af\" tvg-name=\"KPCC\" tvg-logo=\"\" group-title=\"News - International\",KPCC",
+      "https://laist.streamguys1.com/kpcc-mp3?aw_0_1st.playerId=laist"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"c6eaf24b-45d2-42a9-b594-574ad5af2320\" tvg-name=\"KTV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/47a385ae76f03a6c6e9fcf0a94419b149a57ce6a40a3c4012a14f7d3b2cdff0c-256.webp\" group-title=\"News - International\",KTV",
+      "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"2f6aab8b-950a-45d1-aac6-08d6e847185b\" tvg-name=\"KUER NPR Utah\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9bd74227c1d40cd75bfa5512ff4578ffea2bc3adec4b82ca89aa00173e54c2c8.png\" group-title=\"News - International\",KUER NPR Utah",
+      "https://kuer.streamguys1.com/high_icy"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"2b7e82fd-4941-4321-b770-4050206aac39\" tvg-name=\"L'altro Corriere TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/331762bf2671beccb5c992d853a3057a9c7bd1e50795425f1a479b69ec135d81-256.webp\" group-title=\"News - International\",L'altro Corriere TV",
+      "https://52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"842cd8ff-f0c0-4c37-aae1-b5711b89a308\" tvg-name=\"La Z101 Fm\" tvg-logo=\"\" group-title=\"News - International\",La Z101 Fm",
+      "https://streaming.z101digital.com/z101?cb=1779372229211"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"19dbff60-596b-4ae1-90e5-32b8de5971f4\" tvg-name=\"LaC News 24\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/05ad8bc1031a2cf46a716714becaa0d105d861cb5ed02e1afb30a0399751f0f0-256.webp\" group-title=\"News - International\",LaC News 24",
+      "https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b0bf56c9-6b24-4df4-a02c-16448ca715fe\" tvg-name=\"Lara en Redes\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5c021fde9027db6358cf3ac41f5563e1111f6e1b2427677e6b6bbd5613b9aae0-256.webp\" group-title=\"Entertainment\",Lara en Redes",
+      "https://streamtv.laraenredes.com:3020/hybrid/play.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"c30ed107-5c31-4d55-8a38-0c6a62467a56\" tvg-name=\"Le Nouveau Manager TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2bad6a9c7496d2ba10ae00c199501491f24aa504683814304e851d410dee320f.jpg\" group-title=\"News - International\",Le Nouveau Manager TV",
+      "https://lnmlive.com/live/lnmtv.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b62f1ef1-f3c3-48b0-a389-4599b590aa09\" tvg-name=\"Lenca TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/12276be6b40705140d0d6a845e0827cedd59033bdbabaa3792ff91ef11fc8d5a-256.webp\" group-title=\"News - International\",Lenca TV",
+      "https://lencatelevision.com/hls/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4c9a15b9-6c50-46a2-95b6-f11932921551\" tvg-name=\"Lindell TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/009c4d8cca62db52253d38964f5d5971804ce878f6e2fa0532dfbfd7acf65887-256.webp\" group-title=\"News - International\",Lindell TV",
+      "https://stream.vocl.com/hls/lindelltv/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"8751d8e4-7536-4829-a553-92ec55620d67\" tvg-name=\"Lira TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/92846b9556dae9afe937721ed89eef434bf50789b1b62ea6206b42e49bb1b0ad.jpg\" group-title=\"News - International\",Lira TV",
+      "https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b3be04e3-f99b-42e2-ae54-f9dc95f43cde\" tvg-name=\"Living India News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/56deacbed6a1d20a7a823b294aa0c608785a4037dba3ae6fe318eaca9c1e494d-256.webp\" group-title=\"News - International\",Living India News",
+      "https://livingindia.ottlive.co.in/livingindia/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"054b2b9c-8baa-4934-ba0b-910bb1e546c5\" tvg-name=\"LRT Radijas\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ce123b41a089ed98f49bf3e88a29078e9b6d0bb6aedd0be001db2895c3b204cf-256.webp\" group-title=\"News - International\",LRT Radijas",
+      "https://stream-live.lrt.lt/radijas/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"94f10e73-d867-442f-b051-6c6fc08abcf6\" tvg-name=\"M Nadu TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b5647583a182d1d42e71133c439c052f9395b1bc2839640d988e26a510c900a3-256.webp\" group-title=\"News - International\",M Nadu TV",
+      "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"85be43c5-3bcc-495b-90e6-17f739077e74\" tvg-name=\"Maxima TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6c691bddeb84b3525a1fbf94a4350f294596b2debc89071256b1d59ed232d502-256.webp\" group-title=\"Entertainment\",Maxima TV",
+      "https://maximatv.net/hls/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"7206186e-49c8-498f-aa42-e4397aab039d\" tvg-name=\"MC doualiya\" tvg-logo=\"\" group-title=\"News - International\",MC doualiya",
+      "https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"3c7fc8e1-78de-479b-83a2-29f1f74e27d7\" tvg-name=\"MediCOOL TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/04ad80fb2713586727617348b249ede502d158b54532b2f9d5ece5924e8e6938-256.webp\" group-title=\"Entertainment\",MediCOOL TV",
+      "https://live77cdn2.antenaplay.ro/live2_fast/ch1/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4533b9ab-e261-4efc-9a54-203d5a67b28a\" tvg-name=\"Mega News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/76344705b3d94873d28267d9e46bfa1eb88c9b6f7ad3878341f75ded052c362a-256.webp\" group-title=\"News - International\",Mega News",
+      "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"b8ba7079-0848-4562-8e81-8e8e30f0c46e\" tvg-name=\"MIRA Business FM\" tvg-logo=\"https://cdn.mira.fm/favicon.png\" group-title=\"News - International\",MIRA Business FM",
+      "https://radio.mirabusiness.fm:9443/MiraBusinessFM"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"62907ef7-657b-4e7c-8f7a-1fe61fd8e25d\" tvg-name=\"Mireasa+\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/297ef6212d657580c07c01f9526229534e3edf2c60321011ff6ea11e2b103068-256.webp\" group-title=\"Entertainment\",Mireasa+",
+      "https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"aa55ab9d-83da-49a2-9203-97d95f3ddd93\" tvg-name=\"MNB Sport\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9c522608091ef18c9298333375e4b7722559e0e94affbc432e264ec89f4f12cf.png\" group-title=\"Sports - General\",MNB Sport (source 1)",
+      "https://live.mnb.mn/hls/mnb_family.stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"aa55ab9d-83da-49a2-9203-97d95f3ddd93\" tvg-name=\"MNB Sport\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9c522608091ef18c9298333375e4b7722559e0e94affbc432e264ec89f4f12cf.png\" group-title=\"Sports - General\",MNB Sport (MNB Sport)",
+      "https://live.mnb.mn/hls/mnb_sport.stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ea77f8a6-4cf7-475e-bb69-6097295903bc\" tvg-name=\"Monaco Info\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2b114a12e0148e14323c2396af5d910ba0d42e8e59d8973ceb5a39b1ad0cf961.png\" group-title=\"News - International\",Monaco Info",
+      "https://webtv.monacoinfo.com/live/prod/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"597d0923-4f84-4d91-ae0f-b846f207c327\" tvg-name=\"Naftemporiki TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5afa36d20ff426e45a551e036991522c193878385b95f00608808a2f1051e5e3-256.webp\" group-title=\"News - International\",Naftemporiki TV",
+      "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"aec6f301-5b11-46cd-8159-95e50af3983f\" tvg-name=\"National Iranian Congress TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/dddc362e56ebc2007e4f95a48be7ff2854c8a4321c64210881bac4d3a90496cb-256.webp\" group-title=\"News - International\",National Iranian Congress TV",
+      "https://tv.iraniancongress.com/stream/tv.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"2d92557c-e4e3-481a-8a1e-15d8e36380dc\" tvg-name=\"NBA AntenaPlay\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3e05debfb8bc1c97d8057b350c77c9cea778d12c67169a4f6190fb61504817df-256.webp\" group-title=\"Sports - General\",NBA AntenaPlay",
+      "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f5dba169-b96f-4f36-a1f8-a821b59b7f4c\" tvg-name=\"NDR Info (Hamburg) ( MP3 HTTPS-deeplink)\" tvg-logo=\"https://www.ndr.de/apple-touch-icon-120x120.png\" group-title=\"News - International\",NDR Info (Hamburg) ( MP3 HTTPS-deeplink)",
+      "https://icecast.ndr.de/ndr/ndrinfo/hamburg/mp3/128/stream.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"7bb089cd-04f7-4567-8ded-976595f7204d\" tvg-name=\"NDR Info Hamburg\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/61e840484fbb7e776f34819edce4c3929f4f92e1ff3c3feb1dc1fd5aa0d043ae.png\" group-title=\"News - International\",NDR Info Hamburg",
+      "https://icecast.ndr.de/ndr/ndrinfo/hamburg/mp3/128/stream.mp3?1728425407515&aggregator=web"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4e54fc07-9377-4191-b4b4-f66e03a76986\" tvg-name=\"News 24\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c2dee03815e8face77fd3c4630fe02692639bcfc1d5ac68afa2cbc2857aa44d7-256.webp\" group-title=\"News - International\",News 24",
+      "https://tv.balkanweb.com/news24/livestream/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"6350fbb6-606d-4ed3-a590-4709bdd4a0b9\" tvg-name=\"News Marathi 24x7\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d018eaab7c1027d8763bf0298127e08c1946c12419b9fda464bb84acbe83a3fe-256.webp\" group-title=\"News - International\",News Marathi 24x7",
+      "https://live1.ottlive.co.in/newsmarathi/newsmarathi/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4b0a8c00-2d24-4970-8e5d-5849b250e073\" tvg-name=\"News9Live\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d1eddddc435d0f5d0681645dc4a05beba25ab5fad8c689673e378b79aea573b8-256.webp\" group-title=\"News - International\",News9Live",
+      "https://amg01106-amg01106c3-amgplt0844.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d4dc9619-12ad-45c2-b657-7a614798c6c9\" tvg-name=\"NHL AntenaPlay\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c331103239122bbc7c083dd55786d3771c9d26122093a86ff8970cbc4db3365f-256.webp\" group-title=\"Sports - General\",NHL AntenaPlay",
+      "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"1385bb26-5254-421f-82b0-ec8e457d3549\" tvg-name=\"Norte Informativo TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7f926da13017fa3b1a22a068ee2ece1e88b946e407b3794706f7df5d1444e4b2-256.webp\" group-title=\"News - International\",Norte Informativo TV",
+      "https://videohd.live:19360/8076/8076.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"8bbb041f-c7ee-4ae9-9e67-a3a9317c92c6\" tvg-name=\"ntv\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e0c45ce345dbee4b884133c5a72bde8f629ff978c0e51d511a30300b2bff420d.png\" group-title=\"News - International\",ntv",
+      "https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"8d6d9936-8a40-414e-bd4f-73b36443cf74\" tvg-name=\"OcioNews TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/794037e07411f0bb7888fefc1d8b92c61744b682f1515464e07026b2d9ff2450.webp\" group-title=\"News - International\",OcioNews TV",
+      "https://stream.ocionews.com/ocionews/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ab061e35-36b2-411f-ab97-2535699c682d\" tvg-name=\"Oli TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f5566ca9187c8b1e45bb4938a3fd019aef138ba4494be79769093cc43f1d8806-256.webp\" group-title=\"Entertainment\",Oli TV (Oli TV)",
+      "https://hlslive.olidigital.in/olitv/olitv/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ab061e35-36b2-411f-ab97-2535699c682d\" tvg-name=\"Oli TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f5566ca9187c8b1e45bb4938a3fd019aef138ba4494be79769093cc43f1d8806-256.webp\" group-title=\"Entertainment\",Oli TV (Oli TV)",
+      "https://live.olidigital.in/olitv/olitv/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"9b608944-46f1-45e0-99d6-365206721cc6\" tvg-name=\"Onca Cero Alzira\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cfaee70098b555cfe924c5f0de2107f3a180635d6ac4606d67ea673177d021fc.ico\" group-title=\"News - International\",Onca Cero Alzira",
+      "https://atres-live.ondacero.es/live/delegaciones/oc/alzira/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bc2ce3c1-4adc-45a4-950e-382e49797868\" tvg-name=\"Onda Cero (Eventos 1)\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ae59220498b2603a6e60d6aa6f88cc68b6bb1f4d7751c900929e59c833bb24fe.svg\" group-title=\"News - International\",Onda Cero (Eventos 1)",
+      "https://atres-live.ondacero.es/live/ondaceroeventos1/bitrate_1.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"648745fa-b59a-4a3f-b2d3-7a50db1bc82f\" tvg-name=\"Onda CERO ALMERIA 1341 OM\" tvg-logo=\"https://scontent.fmad6-1.fna.fbcdn.net/v/t39.30808-1/288125952_452665483527764_7659324725620607191_n.jpg?stp=dst-jpg_p200x200&_nc_cat=100&ccb=1-7&_nc_sid=5f2048&_nc_ohc=1NQZ9gUALuwQ7kNvgGQ5D67&_nc_ht=scontent.fmad6-1.fna&oh=00_AfDoh1FL59j3Xw7_73jL1nIrYgN4z5q1ZE3VhH1VSWZirQ&oe=66410832\" group-title=\"News - International\",Onda CERO ALMERIA 1341 OM",
+      "https://atres-live.ondacero.es/live/delegaciones/oc/almeria/bitrate_1.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d9497ae5-0cb7-49b9-9ab0-870a7ba8f2a0\" tvg-name=\"Onda Cero Cádiz\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cfaee70098b555cfe924c5f0de2107f3a180635d6ac4606d67ea673177d021fc.ico\" group-title=\"News - International\",Onda Cero Cádiz",
+      "https://atres-live.ondacero.es/live/delegaciones/oc/cadiz/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ddc54962-2ce4-42d0-a22c-6a8ae9ad82a6\" tvg-name=\"Onda Cero Malaga\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cfaee70098b555cfe924c5f0de2107f3a180635d6ac4606d67ea673177d021fc.ico\" group-title=\"News - International\",Onda Cero Malaga",
+      "https://atres-live.ondacero.es/live/delegaciones/oc/malaga/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"dab4e1b9-ceb7-4647-8fd2-7871e48da7ba\" tvg-name=\"Onda Cero Sevilla\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cfaee70098b555cfe924c5f0de2107f3a180635d6ac4606d67ea673177d021fc.ico\" group-title=\"News - International\",Onda Cero Sevilla",
+      "https://atres-live.ondacero.es/live/delegaciones/oc/sevilla/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"669bd4ae-125d-4c70-96c8-133fd6ed13ef\" tvg-name=\"Onda Cero Tenerife\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cfaee70098b555cfe924c5f0de2107f3a180635d6ac4606d67ea673177d021fc.ico\" group-title=\"News - International\",Onda Cero Tenerife",
+      "https://atres-live.ondacero.es/live/delegaciones/oc/tenerife/bitrate_1.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"e98326f4-6084-44df-9fd8-ad3113f1f853\" tvg-name=\"Onda Cero Valladolid\" tvg-logo=\"\" group-title=\"News - International\",Onda Cero Valladolid",
+      "https://atres-live.ondacero.es/live/delegaciones/oc/valladolid/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"af3e42a3-5c9e-417d-84e4-0c5d560701d7\" tvg-name=\"Palestine Al Yawm\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fb5acd77815f72cd11f051c6a42d79893026a37ccbef3f515a5b596e1dc2409e.png\" group-title=\"News - International\",Palestine Al Yawm",
+      "https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"095fd2bf-12c7-4ffa-afef-c1a879899eaa\" tvg-name=\"Palitra News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0122f18127a641273f691df0bd5c08f5373272c10892a222be4602049fd276da.png\" group-title=\"News - International\",Palitra News",
+      "https://live.palitranews.ge/hls/palitratv/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bacec812-50a2-4f4b-8b6f-000c64e50842\" tvg-name=\"Payam TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f2b500d00d911ad1a332d7edb4fbdbe5b21562481f68c71b58aa000895d77357.png\" group-title=\"News - International\",Payam TV",
+      "https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"a5eb09cf-4e27-49d2-88af-440ecb0d4e44\" tvg-name=\"Plous TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a0b280a99ba7c8efacbdb17232a9beea4d1114e08874f2d595c97823a04211fa-256.webp\" group-title=\"Entertainment\",Plous TV",
+      "https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"22686796-1727-40c5-94b8-69152ecf5d1b\" tvg-name=\"Prag News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f35e9a69b8e90998913d9c515c72c8296d8fc1d3dc2d106185795a0c61ad324f-256.webp\" group-title=\"News - International\",Prag News",
+      "https://hls.pragnews.com/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"89810720-3c5d-4435-8a07-6f6ed929837f\" tvg-name=\"Pronews TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/401ab1e65db15f5455ef06a8c59fd188dacddbc51c7d9d3f644c99c3a72f6122.png\" group-title=\"News - International\",Pronews TV",
+      "https://pro.free.hr:3887/live/pronewslive.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4903520f-497c-44c7-a00c-be156123bd2b\" tvg-name=\"PSN Canal 45.2\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ad569431369a1835b3930628652d4859c75863a94b37823607a96253b5e52e26-256.webp\" group-title=\"News - International\",PSN Canal 45.2",
+      "https://srspsn2.live/live/livestream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"469497bf-a9a5-4911-a508-101ed496c303\" tvg-name=\"Rádio 99Fm Moz\" tvg-logo=\"\" group-title=\"News - International\",Rádio 99Fm Moz",
+      "https://streaming2.99fm.co.mz/stream"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"8a3b6cd8-7ab1-409d-a188-4790f3b748c2\" tvg-name=\"RadioAktuell\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/462d6f4ebbb4dee5ca9bbfafb3d6051d9ba55fcdc99b311c8497effc426f6099-256.webp\" group-title=\"News - International\",RadioAktuell",
+      "https://www.radioaktuell.de/aktuell/aktuell.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"6f5b5d15-28b1-4148-95a9-081861ccb3b9\" tvg-name=\"Radiowa Czworka\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8f26fc035549b2ea9cc88b3deaeeb838c29d2a233c2545e69bec580d04271f9e-256.webp\" group-title=\"Entertainment\",Radiowa Czworka",
+      "https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"6dc17923-bd87-47b2-9e8c-7e1899fe8ae0\" tvg-name=\"Régió Rádió\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f53821c10c1caecbe3e607436fb5024cced28dcb3201bb98ead72b661901bbfd-256.webp\" group-title=\"News - International\",Régió Rádió",
+      "https://stream.regioradio.info:8000/radio.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"c53c7bdf-6a95-497d-900e-c50f91ff5704\" tvg-name=\"RN1 - Valencia\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0d8f600bf590c188f3cc2c24552be81339753e5460abd809c8d4ef4c0f7d669d-256.webp\" group-title=\"News - International\",RN1 - Valencia",
+      "https://rnelivestream.rtve.es/rne1/val/128/seglist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"5f433832-cef9-4149-b533-93457a422279\" tvg-name=\"RNA Canal Internacional\" tvg-logo=\"\" group-title=\"News - International\",RNA Canal Internacional",
+      "https://live.paineldj.com.br/proxy/rnangola?mp=/stream"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"dc048c51-f1cd-497c-9ddd-3db2c639ad2d\" tvg-name=\"ROTV Valencia\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/19981f757ee8948bd0155729f0efd28a9155c2e81025a3013a4a9fbdebc6eb4f.png\" group-title=\"Entertainment\",ROTV Valencia",
+      "https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"5f644159-1fa0-4089-a266-ec6ca9ddf4c9\" tvg-name=\"RRI Pro 1 - Kupang\" tvg-logo=\"\" group-title=\"News - International\",RRI Pro 1 - Kupang",
+      "https://stream-node2.rri.co.id/streaming/13/9213/rrikupangpro1.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"8480d57a-58a3-4c96-b38f-b657b1aa3aca\" tvg-name=\"RRI Pro 2 Makassar\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2c850f13172470b12f97baeddd69abfe051062527c2066e1d0bacdb3f03b0cc5-256.webp\" group-title=\"News - International\",RRI Pro 2 Makassar",
+      "https://stream-node0.rri.co.id/streaming/22/9022/rrimakasarpro2.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d4e5fde2-75a3-49e9-8fe4-78258180b7e8\" tvg-name=\"RSelvaTV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0073a449061ba792bc7478ef28ae6ea30ef375b3362cd4f1b169799935f2a57c-256.webp\" group-title=\"News - International\",RSelvaTV",
+      "https://live.obslivestream.com/selvatv/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"4ebfe364-9e0d-488b-b830-d2af57e01357\" tvg-name=\"RTNB Divertissement\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/220704202323cd4fdcefbcf232717edb13c9a8c938338be209803a75df41098c.png\" group-title=\"Entertainment\",RTNB Divertissement",
+      "https://tv2-stream.rtnb.bi/hls/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"69440c10-766d-4fbf-930f-e65ff82c5cf0\" tvg-name=\"Rudaw TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f83d422a1b22231bf7f64f8dbd59159082dfc2e61fee91f4726a835447676b4e-256.webp\" group-title=\"News - International\",Rudaw TV",
+      "https://live.rudaw.net/hls/rudaw-tv/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"2eb39268-6379-4a7a-be4d-eebff1e82005\" tvg-name=\"Sahara 24\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c84601c55955dc568e9d3da80bd733fb65872fd82433bc8ad082cdae4ba3fe1c-256.webp\" group-title=\"News - International\",Sahara 24",
+      "https://live.saharamedias.net:3317/live/shara24live.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f670adaa-5e90-4958-ad55-d1a56c580bc3\" tvg-name=\"serrana stereo 104.7 pueblo bello cesar\" tvg-logo=\"\" group-title=\"News - International\",serrana stereo 104.7 pueblo bello cesar",
+      "https://radio.milivingradio.com/listen/serrana_stereo/stream"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"6c9ade5f-f5de-43ef-bbdc-86a63a66e095\" tvg-name=\"Shams TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/681e74c4b90fb713c09523d7531e2880d7fa48f6c4d4c0014e64b9833af8e1d0-256.webp\" group-title=\"News - International\",Shams TV",
+      "https://stream.shams.tv/hls/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"70bfb51a-0ad6-4b3c-8a74-bbeabba11e98\" tvg-name=\"Sky News Arabia\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6ced949836ee06c55dc3adafb3c060c23fd3b6ff6d601bfc8d1373af5820b560-256.webp\" group-title=\"News - International\",Sky News Arabia",
+      "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"0476276e-5fdc-40d9-8e69-eb210bf1a770\" tvg-name=\"Sky News Arabia Vertical\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7c2e0f0261ddc04e3d1361f4fc657ce1981b4577ff327541cd744a19dd17b3f2-256.webp\" group-title=\"News - International\",Sky News Arabia Vertical",
+      "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f30d4574-bb2b-43f4-b11c-5aa783a52250\" tvg-name=\"SolTV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9d0b531b66ffb6b7227c2afade3bdeb009db07fe745c845767ca468c9ccceb74-256.webp\" group-title=\"Entertainment\",SolTV",
+      "https://stream.solmediaeg.com/soltv/soltv.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f7293738-f188-4712-9aba-5613b4807957\" tvg-name=\"Sudarshan News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/eddb1f31445a509883f7e729f15bc7fea15060e22b1d748943e2f6e417da960e-256.webp\" group-title=\"News - International\",Sudarshan News",
+      "https://ott.livelegitpro.in/sudarshannews/sudarshannews/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f1ba58d7-12ed-4d13-a46b-1ea87b18ba97\" tvg-name=\"SWR Aktuell\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/81de720580244c250abefee8b9de85043f30178f461bff2173d8e4640cdade8e.png\" group-title=\"News - International\",SWR Aktuell",
+      "https://liveradio.swr.de/sw282p3/swraktuell/"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bc0d2bd3-b8d3-4dfc-b882-f63253cba4f8\" tvg-name=\"SWR Aktuell | 48k aac\" tvg-logo=\"\" group-title=\"News - International\",SWR Aktuell | 48k aac",
+      "https://liveradio.swr.de/sw890cl/swraktuell/"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d01dbef9-1a5f-4af8-9eda-8303865a41cf\" tvg-name=\"Talent TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/872823dfcbf0c697b32640f7f58192687e92e7704ca5915cb74f52b7dc51bc22-256.webp\" group-title=\"Sports - General\",Talent TV",
+      "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"14acfdba-5e3a-48bf-a3cd-ad5022465195\" tvg-name=\"Tarang TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c7bdc5da62ecd80e8c30bbaeea91dc22aa94f43b530ce10f2c3c554601c7548f-256.webp\" group-title=\"Entertainment\",Tarang TV",
+      "https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"ce104b04-a325-46c3-97c0-b1df63be16ca\" tvg-name=\"Telewizja Biznesowa\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/bfa693310c962b91970bfdfbebb9f7542d7fde7012e346fda4163442bf578a18-256.webp\" group-title=\"News - International\",Telewizja Biznesowa",
+      "https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"27fd9a94-8630-4ef1-aaba-5706d4b5f251\" tvg-name=\"TJK TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a31ec4548a7ce3e1f3b0e3937bbd34a60ad3e28e21c0ea3c53c6caa3a94cc078.png\" group-title=\"Sports - General\",TJK TV",
+      "https://tjktv-live.tjk.org/tjktv.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"9eb2f7f5-b0c8-48ed-98b3-c5aa34128bfc\" tvg-name=\"TNP News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/34a680a989ae2ff048a1fcfad15b08a106b51f11e9e982152785b292d30fc0f0-256.webp\" group-title=\"News - International\",TNP News",
+      "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"9e168cab-52dd-4046-ba80-b5dd06e404fe\" tvg-name=\"Top News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1108f7ecf46af45e26f252adfa2ba20c44fbb95b9016f28fb44edce1d3d0c47f-256.webp\" group-title=\"News - International\",Top News",
+      "https://live.topnews.co.th/hls/topnews_a_720.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"0aee3674-3fbe-4467-b846-4c4c1c1d7036\" tvg-name=\"Top News (Live1 - Low 240p)\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/35d99449046cc0c26d6628af0d76a3f786f372038488f0e03c800c329139a42d-256.webp\" group-title=\"News - International\",Top News (Live1 - Low 240p)",
+      "https://live.topnews.co.th/hls/topnews_a_240.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"a31fe808-115d-4ce3-a4ba-499e779061a4\" tvg-name=\"TR Sport\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8c11af8f485766fca2c97d30c196586f4160e94418da5fbd2775576426ba49c5-256.webp\" group-title=\"Sports - General\",TR Sport",
+      "https://livetr.teleromagna.it/mia/live/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"09c1025f-688e-400b-b78b-571b8e2c624f\" tvg-name=\"TRT Arabi\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c40c066324897c41f7342552797cabef1706b4f20ae215339d46cb887bcc0e75-256.webp\" group-title=\"News - International\",TRT Arabi",
+      "https://tv-trtarabi.medya.trt.com.tr/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d1149619-009b-4049-9173-d45affaa241c\" tvg-name=\"TV Canal Sur\" tvg-logo=\"\" group-title=\"Entertainment\",TV Canal Sur",
+      "https://streamtvs.tvcanalsur.com.do/hls/stream.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"574a3992-ab71-4275-87ad-82a092b422fe\" tvg-name=\"TV Jadran\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/45c2a6dd4846607819cf95aba2dd7e12620b1954cd0a0b0ca62562c3a0c953a4.png\" group-title=\"News - International\",TV Jadran",
+      "https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"f37abd9a-e39e-4d78-849e-493f6603a429\" tvg-name=\"TVK SMNT\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/21caf0e8e049e2553722d69e147a2ca7e584dc25d51adb6725cf3e1e09ae4700-256.webp\" group-title=\"Entertainment\",TVK SMNT",
+      "https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"45b050fc-7760-41b1-a931-b3c6afa4ab1f\" tvg-name=\"TVK Stella\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/51d892c3a967bba761ddd8c03307639a9b2b47d6941eedcc8025e54d014b17e1-256.webp\" group-title=\"News - International\",TVK Stella",
+      "https://stream.tvkstella.pl/stella/stella.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d883a572-76cc-42e6-8544-633970075158\" tvg-name=\"UNU TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6c22c444df4eb51cb4285966448542660c5faec743b98e469a7f645e8396f145-256.webp\" group-title=\"News - International\",UNU TV",
+      "https://live.unutv.md/hls/unutv/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d3a1ecf2-12d8-4723-a611-5175a18fa380\" tvg-name=\"Útvarp Saga\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/87ef2b9501fc7bb5d9588009c694f4095a8d6dde0c5ad2146e0ca6c139106c53-256.webp\" group-title=\"News - International\",Útvarp Saga",
+      "https://stream.utvarpsaga.is/Hljodver"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"dc073c1a-f7de-4b99-93e0-6fa5ee88299e\" tvg-name=\"VBC News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fb5c4e87356ea5afcc2ff1c06777d1ea52db3dca18adb861859bba3938acf7a5-256.webp\" group-title=\"News - International\",VBC News",
+      "https://live.skystream.in/live/vbcthdpza/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"8a655ea7-55e5-4b50-9ebb-0991b9bb6769\" tvg-name=\"Vergina TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c0250323886bf15594631cd99c8b1b7b1b9c61831ac8e0f0d9ced9898dfb4c93-256.webp\" group-title=\"News - International\",Vergina TV",
+      "https://verginanews.gr:8443/hls_live/stream1.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"15f45846-b7a8-4a2e-9382-3ffadb348300\" tvg-name=\"Vikerraadio\" tvg-logo=\"\" group-title=\"News - International\",Vikerraadio",
+      "https://icecast.err.ee/vikerraadiokorge.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"15756b4a-2cb7-40a4-a387-0bbbf9d761ad\" tvg-name=\"Visir\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/dc576f48d9097196a2ec377511e424bf3af02e12acbf43f05f292a678bb3066e.jpg\" group-title=\"News - International\",Visir",
+      "https://live.visir.is/hls-live/visir.smil/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d9825724-36da-4aab-ac86-48afee676584\" tvg-name=\"VoA TV Persian\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/41a0fa81cabfd5867c7c7d815c6ea2dfacc0c6ddab629ca39079bdc1b79508de.png\" group-title=\"News - International\",VoA TV Persian",
+      "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"bd7e0137-4617-4276-a423-7f74c589cd3d\" tvg-name=\"VOV1\" tvg-logo=\"\" group-title=\"News - International\",VOV1",
+      "https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"7dbbce99-20ff-4d21-adb8-8bfdb7f61bc9\" tvg-name=\"VOV4\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c77ab990c46ac1ed964482c50906b905b9d7dc2df9f998b292520a9cc24d66f8-256.webp\" group-title=\"News - International\",VOV4",
+      "https://audio-lss.vov.vn/live/vov4.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"69bc26fd-11e3-4fd3-b426-e6b03b736585\" tvg-name=\"Wapp\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a17aaac8d8cb4cde2187ba9d5e373a4c24bf0cab55b3d4e00ac7e013919a274f.png\" group-title=\"Entertainment\",Wapp",
+      "https://stream.wapptv.cl/video/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"2c75cfc5-f403-46a6-8750-b1867a83dd4b\" tvg-name=\"WBUR\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/279752da1e160f81c2b26c5c1af22ae2e1fe9a75286cda6cc9d250450950eabb-256.webp\" group-title=\"News - International\",WBUR",
+      "https://fm909.wbur.org/wbur_www"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"6aca4e25-bf9b-403c-a9f2-43e70ef14cf0\" tvg-name=\"WDR 5 Nachrichten\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7651c7bc704d919557687225b89e926823c2c97e01baaafd47b1a1fadfddaab6.ico\" group-title=\"News - International\",WDR 5 Nachrichten",
+      "https://www.wdr.de/realaudio/radio/nachrichten/nachrichten_wdr5.mp3"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"7b4f4196-72f2-40f5-a87c-80673af62856\" tvg-name=\"WeatherNation\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f0798cf0c135c2ba2186a1dfd5c32015c42fc1b3cf0bd24558093495d9f720f8-256.webp\" group-title=\"News - International\",WeatherNation",
+      "https://stream.weathernationtv.com/WNTVStirr_eokxldieulowixkdimn/ND1/playlistSCTE35.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"66129186-4994-4008-9bb8-96d9df0b06bd\" tvg-name=\"WOSU 89.7 NPR News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cdb82c8c551bb05370bd62bb292efde531c9e014de80bfd3b897369494c7e2e9.png\" group-title=\"News - International\",WOSU 89.7 NPR News",
+      "https://wosu.streamguys1.com/NPR_128"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"c1abf64c-37e7-41f2-b099-e2f7d7e7ae91\" tvg-name=\"WUFT News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9ff50b349f85fe30fce15b6d0c6c5e6732d91de2f7218dd913031af5acd7295e.ico\" group-title=\"News - International\",WUFT News",
+      "https://ais-sa1.streamon.fm/7647_48k.aac/playlist.m3u8?listenerId=d022961cd3f2d326b3099ffd4020559b&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1583551216"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"77a89ac3-c04d-40d9-b5d3-d2c04b24614c\" tvg-name=\"WUWM 89.7 Milwaukee's NPR\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/043a3f45fa89fa0c78eb7133a7072af247ff485ee7580981cb2b29f6592b5317-256.webp\" group-title=\"News - International\",WUWM 89.7 Milwaukee's NPR",
+      "https://www.tundracast.stream:3040/mount1?uuid=y48h2oci9"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"420a6968-2785-484c-b550-de203da1c777\" tvg-name=\"ZB Cinema\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/db35416fc08b832214d66f4ece739add00105f64fcc8c11bfa25a95ab5a52643-256.webp\" group-title=\"Entertainment\",ZB Cinema",
+      "https://server.zillarbarta.com/ZBCINEMA/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"398efb4c-eba2-4bf8-8149-c2a49b5e842e\" tvg-name=\"ZillarBarta News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6a907dcf31199d9e3568247d20b2d04de0f9e1fe6f887294b6903daa747dd663-256.webp\" group-title=\"News - International\",ZillarBarta News",
+      "https://server.zillarbarta.com/zillarbarta/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"9c5758c4-d0f9-4f80-9d25-a6d901c50f7c\" tvg-name=\"Παραπολιτικά 90.1\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1bb327096db5a6e18bb8b6af69515053bbcf7426b94f50ba5ef6ce1ebcd21481-256.webp\" group-title=\"News - International\",Παραπολιτικά 90.1",
+      "https://netradio.live24.gr/athinaradio"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"640cd916-c057-4eb7-a745-d7d6afa7321a\" tvg-name=\"БНР – Радио Благоевград\" tvg-logo=\"\" group-title=\"News - International\",БНР – Радио Благоевград",
+      "https://lb-hls.cdn.bg/2032/fls/Blagoevgrad.stream/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"47564560-ccb0-4c8a-add3-7e4980cecc5b\" tvg-name=\"БНР – Радио Видин\" tvg-logo=\"\" group-title=\"News - International\",БНР – Радио Видин",
+      "https://lb-hls.cdn.bg/2032/fls/Vidin.stream/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"7a53b902-7691-4bea-9a7f-495b8e8ca90f\" tvg-name=\"Громадське радіо\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4cad842a7dc0170aafc3b97fbf31466b578752348786e92d70082e55b1691d4d.svg\" group-title=\"News - International\",Громадське радіо",
+      "https://hromadske.radio/radio_https_upstream"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"6f661273-6d59-4b40-acc4-2ffa910670f5\" tvg-name=\"云南新闻广播\" tvg-logo=\"\" group-title=\"News - International\",云南新闻广播",
+      "https://gbw.ynradio.cn/radio/xwgb.stream/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"0fa47b72-be34-4561-947c-f9f1b110879f\" tvg-name=\"澳門電台 FM100.7\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ee5150ead9ca40aff74b40fc97fbdea8d59999ac69787a58c5675497279c1b41.png\" group-title=\"News - International\",澳門電台 FM100.7",
+      "https://globallive.tdm.com.mo/live/rch2a.live/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"05db14df-7414-4eee-a113-1e8127247ccb\" tvg-name=\"香港普通话台\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2cc6a65fee2f185550960e3a2270fd64840f9504c0a1468ed9aafde7e092fc5c.png\" group-title=\"News - International\",香港普通话台",
+      "https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8"
+    ]
+  ]
+}
