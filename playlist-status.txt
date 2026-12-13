@@ -1,4 +1,4 @@
-Last refresh attempt (UTC): 2026-12-13T23:20:37.589445+00:00
+Last refresh attempt (UTC): 2026-12-13T23:29:09.586728+00:00
 Unique stream URLs: 3444
 International: 2187 entries
 Public TV: 108 entries
@@ -18,3 +18,4 @@ Entertainment: 52
 News - USA: 27
 News - International: 189
 Local - New York: 3 entries (including existing feeds)
+Order: USA first; identical URLs removed, alternate feeds retained.
