@@ -107,6 +107,27 @@ jobs:
           PY
       - name: Expand sports, news and entertainment
         run: python3 expand_channels.py
+      - name: Group New York local news
+        run: |
+          python3 - <<'PY'
+          from expand_channels import PLAYLIST, STATUS, parse, with_group
+          base = PLAYLIST.read_text()
+          rows = list(parse(base))
+          local = [(with_group(i, "Local - New York"), u) for i,u in rows if 'tvg-id="CBSNewsNewYork.us"' in i]
+          for ident, name, url in [
+              ("WNYWNews.us", "FOX 5 New York - Local News", "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8"),
+              ("NBCNewYorkNews.us", "NBC 4 New York - Local News", "https://nbcu-nbcnewyorknews-firetv.amagi.tv/playlist.m3u8")]:
+              local.append((f'#EXTINF:-1 tvg-id="{ident}" group-title="Local - New York",{name}',url))
+          seen = set()
+          lines = [base.splitlines()[0]]
+          for info,url in local + rows:
+              if url not in seen:
+                  lines.extend([info,url])
+                  seen.add(url)
+          PLAYLIST.write_text("\n".join(lines)+"\n")
+          import re
+          STATUS.write_text(re.sub(r'Unique stream URLs: [0-9]+',f'Unique stream URLs: {len(seen)}',STATUS.read_text())+f'Local - New York: {len(local)} entries (including existing feeds)\n')
+          PY
       - name: Build filtered XMLTV guide
         run: python3 build_epg.py
       - name: Publish playlist and guide to repository
