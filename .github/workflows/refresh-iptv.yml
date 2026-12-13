@@ -105,6 +105,8 @@ jobs:
           if __name__ == "__main__":
               main()
           PY
+      - name: Expand sports, news and entertainment
+        run: python3 expand_channels.py
       - name: Build filtered XMLTV guide
         run: python3 build_epg.py
       - name: Publish playlist and guide to repository
@@ -112,7 +114,7 @@ jobs:
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add playlist.m3u playlist-status.txt .playlist-cache.json epg-status.txt
+          git add playlist.m3u playlist-status.txt .playlist-cache.json .extra-channels-cache.json epg-status.txt
           if test -f epg.xml; then git add epg.xml; fi
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public IPTV playlist and guide"
