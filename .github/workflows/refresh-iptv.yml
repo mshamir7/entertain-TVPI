@@ -146,40 +146,14 @@ jobs:
               def has(pattern):
                   return bool(re.search(pattern,n,re.I))
               us = (g in ('USA','News - USA') or attr('tvg-country')=='US'
-                    or re.search(r'\.us(?:@.*)?
-        run: python3 build_epg.py
-      - name: Publish playlist and guide to repository
-        shell: bash
-        run: |
-          git config user.name github-actions[bot]
-          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add playlist.m3u playlist-status.txt .playlist-cache.json .extra-channels-cache.json epg-status.txt
-          if test -f epg.xml; then git add epg.xml; fi
-          if ! git diff --cached --quiet; then
-            git commit -m "Refresh public IPTV playlist and guide"
-            git push
-          fi
-,ident,re.I)
+                    or re.search(r'\.us(?:@.*)?$',ident,re.I)
                     or has(r'^(CBS News\b|ABC News Live\b|NBC News NOW|USA Today|SportsGrid|30A Ridiculous TV|Fox Weather)'))
               if g == 'Local - New York': group='01 USA - Local New York'
               elif g.startswith(('Movies:', 'VOD Movies','Documentaries:')): group='09 '+g
               elif us and has(r'\b(NFL|American Football|College Football)\b'): group='02 USA - Football'
               elif us and has(r'\b(NBA|WNBA|Basketball)\b'): group='03 USA - Basketball'
               elif has(r'\b(soccer|FIFA|golazo|solocalcio)\b') or g=='Sports - Soccer': group='04 Soccer'
-              elif us and (g.startswith('Sports') or has(r'sport|^Stadium$|^Rev.n
-        run: python3 build_epg.py
-      - name: Publish playlist and guide to repository
-        shell: bash
-        run: |
-          git config user.name github-actions[bot]
-          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add playlist.m3u playlist-status.txt .playlist-cache.json .extra-channels-cache.json epg-status.txt
-          if test -f epg.xml; then git add epg.xml; fi
-          if ! git diff --cached --quiet; then
-            git commit -m "Refresh public IPTV playlist and guide"
-            git push
-          fi
-)): group='05 USA - Sports'
+              elif us and (g.startswith('Sports') or has(r'sport|^Stadium$|^Rev.n$')): group='05 USA - Sports'
               elif us and (g.startswith('News') or g in ('Business','Weather') or has(r'News|CNBC|Bloomberg|Reuters|FOX Live Now|Cheddar|Court TV|Weather|America.s Voice|Biz TV')): group='06 USA - News'
               elif us and (g=='Entertainment' or has(r'Buzzr|Retro TV|Heartland|BBC Food|BBC Home|Docurama|Comedy|Music|Botflix TV')): group='07 USA - Entertainment'
               elif us: group='08 USA - Television'
