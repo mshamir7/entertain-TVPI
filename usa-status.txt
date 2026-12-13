@@ -1,0 +1,71 @@
+01 New York - Local News: 3
+02 Soccer: 1
+03 Sports: 5
+04 Entertainment: 13
+05 News: 37
+06 Movies: Shorts: 40
+06 Movies: World Classics: 263
+Guide IDs matched: 2
+Live URL checks: 60
+Manifests returned: 36
+404/410 skipped this run; other results retained. No video playback test.
+CBS News New York: manifest
+FOX 5 New York - Local News: HTTP 302
+NBC 4 New York - Local News: unconfirmed
+CBS Sports Golazo Network: HTTP 500
+CBS Sports HQ: manifest
+NBC Sports NOW: manifest
+Rev'n: manifest
+SportsGrid: manifest
+Stadium: HTTP 400
+ABC News: manifest
+ABC News Live: HTTP 404
+AccuWeather NOW: HTTP 302
+America's Voice: manifest
+Biz TV: manifest
+Bloomberg: HTTP 301
+Bloomberg Originals: HTTP 301
+Bloomberg TV US Live Event: HTTP 301
+Bloomberg TV US Politics Live Event: HTTP 301
+Bloomberg TV+: HTTP 301
+CBS News: HTTP 400
+CBS News (Alternate 1): HTTP 302
+CBS News 24/7: manifest
+CBS News 24/7 (Alternate 1): manifest
+CBS News Bay Area: manifest
+CBS News Boston: manifest
+CBS News Chicago: HTTP 403
+CBS News Colorado: manifest
+CBS News Detroit: manifest
+CBS News Los Angeles: manifest
+CBS News Miami: manifest
+CBS News Minnesota: manifest
+CBS News Philadelphia: HTTP 403
+CBS News Pittsburgh: HTTP 403
+CBS News Texas: manifest
+Cheddar: manifest
+Court TV: manifest
+FOX Live Now: manifest
+Fox Weather: manifest
+KTCA-DT5: unconfirmed
+Moconomy: manifest
+NBC News: manifest
+NBC News NOW: manifest
+Newsmax TV: manifest
+Scripps News: manifest
+USA Today: HTTP 302
+WeatherNation: manifest
+Yahoo! Finance: manifest
+30A Ridiculous TV: manifest
+48 Hours: HTTP 302
+Botflix TV: manifest
+Docurama: unconfirmed
+Drybar Comedy: manifest
+FNX: unconfirmed
+Heartland: manifest
+Retro TV: manifest
+America TeVe: manifest
+Monster Jam: HTTP 302
+NASA TV Media: manifest
+PFL MMA: HTTP 302
+Stryk TV: unconfirmed
