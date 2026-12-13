@@ -190,12 +190,67 @@ jobs:
           PY
       - name: Build filtered XMLTV guide
         run: python3 build_epg.py
+      - name: Build US playlist and check live manifests
+        run: |
+          python3 - <<'PY'
+          from expand_channels import parse,split_info,PLAYLIST
+          from pathlib import Path
+          import re, urllib.request, urllib.parse, concurrent.futures, collections
+          import xml.etree.ElementTree as ET
+          hosts=set('cbsn-ny.cbsnstream.cbsnews.com cdn-uw2-prod.tsv2.amagi.tv nbcu-nbcnewyorknews-firetv.amagi.tv proped3fhg87.airspace-cdn.cbsivideo.com propee33f9c2.airspace-cdn.cbsivideo.com d4whmvwm0rdvi.cloudfront.net lukentvlive.vgcdn.net sportsgrid-tribal.amagi.tv bcovlive-a.akamaihd.net abcnews-streams.akamaized.net cdn-ue1-prod.tsv2.amagi.tv d2jiqiw4g5lj5k.cloudfront.net 2-fss-1.streamhoster.com bloomberg.com cbsnews.akamaized.net dai.google.com cbsn-us-vtt.cbsnstream.cbsnews.com cbsn-us.cbsnstream.cbsnews.com cbsn-sf.cbsnstream.cbsnews.com cbsn-bos.cbsnstream.cbsnews.com cbsn-chi.cbsnstream.cbsnews.com cbsn-den.cbsnstream.cbsnews.com cbsn-det.cbsnstream.cbsnews.com cbsn-la.cbsnstream.cbsnews.com cbsn-mia.cbsnstream.cbsnews.com cbsn-min.cbsnstream.cbsnews.com cbsn-phi.cbsnstream.cbsnews.com cbsn-pit.cbsnstream.cbsnews.com cbsn-dal.cbsnstream.cbsnews.com hls.livecdn.io content.uplynk.com fox-foxnewsnow-vizio.amagi.tv 247wlive.foxweather.com api.new.livestream.com amogonetworx-moconomy-2-us.tcl.wurl.tv d1bl6tskrpq9ze.cloudfront.net d1si3n1st4nkgb.cloudfront.net nmxlive.akamaized.net d2ferbiwcx1539.cloudfront.net d1ewctnvcwvvvu.cloudfront.net 30a-tv.com hls.botflix.tv cinedigm.vo.llnwd.net drybar-drybarcomedy-1-us.samsung.wurl.tv fnx.lls.pbs.org live.gideo.video ntv2.akamaized.net jmp2.uk FFFFFFF110156200.tvustream.com'.split())
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args): return None
+          def check(url):
+              try:
+                  with urllib.request.build_opener(NoRedirect).open(url, timeout=5) as response:
+                      return 'manifest' if response.read(256).lstrip().startswith(b'#EXTM3U') else 'unconfirmed'
+              except Exception as e:
+                  return 'HTTP '+str(e.code) if hasattr(e,'code') else 'unconfirmed'
+          groups={'01':'01 New York - Local News','04':'02 Soccer','05':'03 Sports','06':'05 News','07':'04 Entertainment','08':'04 Entertainment'}
+          base=PLAYLIST.read_text()
+          entries=[]
+          for info,url in parse(base):
+              prefix,name=split_info(info)
+              def field(k):
+                  m=re.search(k+r'="([^"]*)"',prefix)
+                  return m[1] if m else ''
+              g=field('group-title')
+              movie=g.startswith('09 Movies:') and field('tvg-country')=='US'
+              if movie:
+                  group='06 '+g[3:]
+              else:
+                  if g[:2] not in groups or not url.startswith('https://') or urllib.parse.urlsplit(url).netloc not in hosts: continue
+                  if re.search(r'Poland|Bloomberg TV (Asia|Australia|EMEA)|ABC News Live \d+|Radio|FIFA|SOLOCALCIO|BBC |Pluto TV',name,re.I): continue
+                  group=groups[g[:2]]
+              prefix=re.sub(r'group-title="[^"]*"',lambda m:'group-title="'+group+'"',prefix)
+              name=name.replace('CBS News 24/7 (CBS News 24/7)','CBS News 24/7')
+              entries.append((group,name,field('tvg-id'),prefix,url,movie))
+          live=[row[-2] for row in entries if not row[-1]]
+          with concurrent.futures.ThreadPoolExecutor(6) as pool:
+              health=dict(zip(live,pool.map(check,live)))
+          out=[base.splitlines()[0]]
+          counts=collections.Counter()
+          ids=set()
+          for group,name,ident,prefix,url,movie in sorted(entries):
+              if health.get(url) in ('HTTP 404','HTTP 410'): continue
+              counts[group]+=1
+              if not movie and ident: ids.add(ident)
+              out.extend([prefix+','+name,url])
+          if not live or len(out)<3: raise ValueError('Empty US source')
+          Path('usa.m3u').write_text('\n'.join(out)+'\n')
+          guide=set()
+          if Path('epg.xml').exists():
+              guide={c.get('id') for c in ET.parse('epg.xml').findall('channel')}
+          report=[f'{k}: {v}' for k,v in counts.items()]+[f'Guide IDs matched: {len(ids & guide)}',f'Live URL checks: {len(live)}',f'Manifests returned: {list(health.values()).count("manifest")}','404/410 skipped this run; other results retained. No video playback test.']
+          report.extend(name+': '+health[url] for _,name,_,_,url,movie in entries if not movie)
+          Path('usa-status.txt').write_text('\n'.join(report)+'\n')
+          PY
       - name: Publish playlist and guide to repository
         shell: bash
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add playlist.m3u playlist-status.txt .playlist-cache.json .extra-channels-cache.json epg-status.txt
+          git add usa.m3u usa-status.txt playlist.m3u playlist-status.txt .playlist-cache.json .extra-channels-cache.json epg-status.txt
           if test -f epg.xml; then git add epg.xml; fi
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public IPTV playlist and guide"
