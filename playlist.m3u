@@ -2101,6 +2101,8 @@ https://30a-tv.com/gh.m3u8
 https://30a-tv.com/feeds/xodglobal/30atv.m3u8
 #EXTINF:-1 tvg-id="de904d58-91a4-4d06-b5d9-b8fbb6f73793" tvg-name="30A Investment Pitch" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8c2205b4ada9696174241c09098d1bdd3c921d1d5f8a4f5b5321c7de5df53607-256.webp" group-title="11 International News",30A Investment Pitch (30A Investment Pitch) (Alternate 1)
 https://www.30a-tv.com/InvPit.m3u8
+#EXTINF:-1 tvg-id="443c018f-f330-4373-9d7b-c5a23fb6061e" tvg-name="360" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/83402a382ef7dd0029c4ba6a909b979ac73f88c53ca6468863c3ba634d51e593-256.webp" group-title="11 International News",360
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="3b885feb-21b5-44cd-936f-88e16bfdabd6" tvg-name="936 ABC Hobart" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/be5689c5623f2752728f4fc0c0e26bcc238c38c4828fb84a78996ef4cee985cb-256.webp" group-title="11 International News",936 ABC Hobart
 https://streaming.abc-cdn.net.au/audio/hls/localhobart.m3u8?source=web
 #EXTINF:-1 tvg-id="767905de-5b67-4e4e-9039-bb4ebc9f26a1" tvg-name="ABC News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/87eb9c43955676236761355a4556f157fa6a7736d08656b51a36e41cde30dde6-256.webp" group-title="11 International News",ABC News
@@ -3331,8 +3333,6 @@ https://ztnr.rtve.es/ztnr/1688885.m3u8
 https://ztnr.rtve.es/ztnr/3987218.m3u8
 #EXTINF:-1 tvg-id="b0bf56c9-6b24-4df4-a02c-16448ca715fe" tvg-name="Lara en Redes" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5c021fde9027db6358cf3ac41f5563e1111f6e1b2427677e6b6bbd5613b9aae0-256.webp" group-title="12 Entertainment",Lara en Redes
 https://streamtv.laraenredes.com:3020/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="85be43c5-3bcc-495b-90e6-17f739077e74" tvg-name="Maxima TV" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6c691bddeb84b3525a1fbf94a4350f294596b2debc89071256b1d59ed232d502-256.webp" group-title="12 Entertainment",Maxima TV
-https://maximatv.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="3c7fc8e1-78de-479b-83a2-29f1f74e27d7" tvg-name="MediCOOL TV" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/04ad80fb2713586727617348b249ede502d158b54532b2f9d5ece5924e8e6938-256.webp" group-title="12 Entertainment",MediCOOL TV
 https://live77cdn2.antenaplay.ro/live2_fast/ch1/stream.m3u8
 #EXTINF:-1 tvg-id="62907ef7-657b-4e7c-8f7a-1fe61fd8e25d" tvg-name="Mireasa+" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/297ef6212d657580c07c01f9526229534e3edf2c60321011ff6ea11e2b103068-256.webp" group-title="12 Entertainment",Mireasa+

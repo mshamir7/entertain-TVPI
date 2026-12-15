@@ -351,6 +351,10 @@
       "https://30a-tv.com/feeds/masters/30atv.m3u8"
     ],
     [
+      "#EXTINF:-1 tvg-id=\"443c018f-f330-4373-9d7b-c5a23fb6061e\" tvg-name=\"360\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/83402a382ef7dd0029c4ba6a909b979ac73f88c53ca6468863c3ba634d51e593-256.webp\" group-title=\"News - International\",360",
+      "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
+    ],
+    [
       "#EXTINF:-1 tvg-id=\"3b885feb-21b5-44cd-936f-88e16bfdabd6\" tvg-name=\"936 ABC Hobart\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/be5689c5623f2752728f4fc0c0e26bcc238c38c4828fb84a78996ef4cee985cb-256.webp\" group-title=\"News - International\",936 ABC Hobart",
       "https://streaming.abc-cdn.net.au/audio/hls/localhobart.m3u8?source=web"
     ],
@@ -989,10 +993,6 @@
     [
       "#EXTINF:-1 tvg-id=\"94f10e73-d867-442f-b051-6c6fc08abcf6\" tvg-name=\"M Nadu TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b5647583a182d1d42e71133c439c052f9395b1bc2839640d988e26a510c900a3-256.webp\" group-title=\"News - International\",M Nadu TV",
       "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8"
-    ],
-    [
-      "#EXTINF:-1 tvg-id=\"85be43c5-3bcc-495b-90e6-17f739077e74\" tvg-name=\"Maxima TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6c691bddeb84b3525a1fbf94a4350f294596b2debc89071256b1d59ed232d502-256.webp\" group-title=\"Entertainment\",Maxima TV",
-      "https://maximatv.net/hls/stream.m3u8"
     ],
     [
       "#EXTINF:-1 tvg-id=\"7206186e-49c8-498f-aa42-e4397aab039d\" tvg-name=\"MC doualiya\" tvg-logo=\"\" group-title=\"News - International\",MC doualiya",
