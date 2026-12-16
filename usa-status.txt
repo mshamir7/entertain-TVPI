@@ -5,7 +5,7 @@
 05 News: 40
 06 Movies: Shorts: 40
 06 Movies: World Classics: 263
-Guide IDs matched: 38 of 63
+Guide IDs matched: 42 of 63
 Live URL checks: 66
 Manifests returned: 42
 404/410 skipped this run; other results retained. No video playback test.
@@ -77,19 +77,19 @@ PFL MMA: HTTP 302
 Stryk TV: unconfirmed
 
 PlutoTV/us: 29 matched source schedules
-SamsungTVPlus/us: 21 matched source schedules
-Roku/all: 0 matched source schedules
+SamsungTVPlus/us: 22 matched source schedules
+Roku/all: 32 matched source schedules
 30A Georgia Hollywood Review: no listings
 30A Investment Pitch (30A Investment Pitch): no listings
 30A Luxe Life Discovered: no listings
 30A Ridiculous TV: no listings
 30A Sidewalks: no listings
 30A Television Channel: no listings
-48 Hours: PlutoTV/us
-ABC News: PlutoTV/us
-AccuWeather NOW: SamsungTVPlus/us
-America TeVe: no listings
-America's Voice: no listings
+48 Hours: Roku/all
+ABC News: Roku/all
+AccuWeather NOW: Roku/all
+America TeVe: Roku/all
+America's Voice: Roku/all
 Biz TV: no listings
 Bloomberg Originals: SamsungTVPlus/us
 Bloomberg TV US Live Event: no listings
@@ -98,47 +98,47 @@ Bloomberg TV+: PlutoTV/us
 Bloomberg: no listings
 Botflix News Network: no listings
 Botflix TV: no listings
-CBS News: PlutoTV/us
-CBS News 24/7: PlutoTV/us
-CBS News Bay Area: PlutoTV/us
-CBS News Boston: PlutoTV/us
-CBS News Chicago: PlutoTV/us
-CBS News Colorado: PlutoTV/us
-CBS News Detroit: PlutoTV/us
-CBS News Los Angeles: PlutoTV/us
-CBS News Miami: PlutoTV/us
-CBS News Minnesota: PlutoTV/us
-CBS News New York: PlutoTV/us
-CBS News Philadelphia: PlutoTV/us
-CBS News Pittsburgh: PlutoTV/us
-CBS News Texas: PlutoTV/us
-CBS Sports Golazo Network: SamsungTVPlus/us
-CBS Sports HQ: PlutoTV/us
+CBS News: Roku/all
+CBS News 24/7: Roku/all
+CBS News Bay Area: Roku/all
+CBS News Boston: Roku/all
+CBS News Chicago: Roku/all
+CBS News Colorado: Roku/all
+CBS News Detroit: Roku/all
+CBS News Los Angeles: Roku/all
+CBS News Miami: Roku/all
+CBS News Minnesota: Roku/all
+CBS News New York: Roku/all
+CBS News Philadelphia: Roku/all
+CBS News Pittsburgh: Roku/all
+CBS News Texas: Roku/all
+CBS Sports Golazo Network: Roku/all
+CBS Sports HQ: Roku/all
 Cheddar: no listings
-Court TV: PlutoTV/us
+Court TV: Roku/all
 Docurama: no listings
 Drybar Comedy: SamsungTVPlus/us
 FNX: no listings
-FOX Live Now: PlutoTV/us
+FOX Live Now: Roku/all
 Fox Weather: existing guide
 Heartland: PlutoTV/us
 KTCA-DT5: no listings
 Moconomy: no listings
-Monster Jam: PlutoTV/us
+Monster Jam: Roku/all
 NASA TV Media: no listings
-NBC 4 New York - Local News: no listings
-NBC News NOW: PlutoTV/us
-NBC News: PlutoTV/us
-NBC Sports NOW: PlutoTV/us
+NBC 4 New York - Local News: Roku/all
+NBC News NOW: Roku/all
+NBC News: Roku/all
+NBC Sports NOW: Roku/all
 Newsmax TV: existing guide
-PFL MMA: PlutoTV/us
+PFL MMA: Roku/all
 Retro TV: no listings
 Rev'n: no listings
-Scripps News: PlutoTV/us
-SportsGrid: SamsungTVPlus/us
+Scripps News: Roku/all
+SportsGrid: Roku/all
 Stadium: SamsungTVPlus/us
 Stryk TV: no listings
 USA Today: SamsungTVPlus/us
-FOX 5 New York - Local News: no listings
-WeatherNation: SamsungTVPlus/us
+FOX 5 New York - Local News: Roku/all
+WeatherNation: Roku/all
 Yahoo! Finance: SamsungTVPlus/us

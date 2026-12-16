@@ -311,6 +311,10 @@
   ],
   "https://broadcastatlas.com/official.m3u": [
     [
+      "#EXTINF:-1 tvg-id=\"9d3d0af8-6354-41c3-a4ab-71b9e8e7baf3\" tvg-name=\"105.7 ABC Darwin\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b4b2459c0cdd13e621ec4412ca5fb6eb756695edb9f624e6f81adb8573b6737a-256.webp\" group-title=\"News - International\",105.7 ABC Darwin",
+      "https://streaming.abc-cdn.net.au/audio/hls/localdarwin.m3u8?source=web"
+    ],
+    [
       "#EXTINF:-1 tvg-id=\"24Horas.es\" tvg-name=\"24 Horas\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7b6ec128f0bccd13a2ff45f5c69d4197e983f48a8f228f45d24a4e75e84f7f25-256.webp\" group-title=\"News - International\",24 Horas",
       "https://ztnr.rtve.es/ztnr/1694255.m3u8"
     ],
@@ -353,6 +357,14 @@
     [
       "#EXTINF:-1 tvg-id=\"360.tr\" tvg-name=\"360\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/83402a382ef7dd0029c4ba6a909b979ac73f88c53ca6468863c3ba634d51e593-256.webp\" group-title=\"News - International\",360",
       "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"189c7b12-1761-4c2c-ac0a-aecdc9317b3a\" tvg-name=\"666 ABC Canberra\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cea3a236af61170d77ef3351c30d95c7fe1311cce9976d41586721b23ed241ec-256.webp\" group-title=\"News - International\",666 ABC Canberra",
+      "https://streaming.abc-cdn.net.au/audio/hls/localcanberra.m3u8?source=web"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"04714593-8232-4d20-9e6d-3e6fe7d952c8\" tvg-name=\"90.7 WMFE-FM\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/31fc441f600637d237003a6b4fd4d312f006d7c09f4bfcd33ab453331c63042f.png\" group-title=\"News - International\",90.7 WMFE-FM",
+      "https://wmfe-iad.streamguys1.com/wmfe.mp3"
     ],
     [
       "#EXTINF:-1 tvg-id=\"3b885feb-21b5-44cd-936f-88e16bfdabd6\" tvg-name=\"936 ABC Hobart\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/be5689c5623f2752728f4fc0c0e26bcc238c38c4828fb84a78996ef4cee985cb-256.webp\" group-title=\"News - International\",936 ABC Hobart",
@@ -417,6 +429,10 @@
     [
       "#EXTINF:-1 tvg-id=\"Alarabiya.ae\" tvg-name=\"Alarabiya\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ec3f294bedcf3dd37fd234ba910356a033e30305fcbe9a1c211e22d29f3db059.png\" group-title=\"News - International\",Alarabiya (Al Arabiya)",
       "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"01787ff7-c1ea-4901-af97-efae304f3553\" tvg-name=\"Algérie Internationale الجزائر الدولية\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9bfa65bd2ba93c144d5deae943bacf049748586a41d171b92ea7f8f286c67f18-256.webp\" group-title=\"News - International\",Algérie Internationale الجزائر الدولية",
+      "https://webradio3.tda.dz:8001/Internationale_64K.mp3"
     ],
     [
       "#EXTINF:-1 tvg-id=\"AlmahriahTV.tr\" tvg-name=\"Almahriah TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8f3197530b631998fc0e40f9f169fcef3a09caa26ac99a17ef71db7ee28d243f-256.webp\" group-title=\"News - International\",Almahriah TV",
@@ -947,12 +963,20 @@
       "https://laist.streamguys1.com/kpcc-mp3?aw_0_1st.playerId=laist"
     ],
     [
+      "#EXTINF:-1 tvg-id=\"f1e4c245-aced-4e9f-b4ce-a781043332ce\" tvg-name=\"KPUB NPR Arizona\" tvg-logo=\"\" group-title=\"News - International\",KPUB NPR Arizona",
+      "https://knau.streamguys1.com/kpub-mp3"
+    ],
+    [
       "#EXTINF:-1 tvg-id=\"KTV.kr\" tvg-name=\"KTV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/47a385ae76f03a6c6e9fcf0a94419b149a57ce6a40a3c4012a14f7d3b2cdff0c-256.webp\" group-title=\"News - International\",KTV",
       "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8"
     ],
     [
       "#EXTINF:-1 tvg-id=\"2f6aab8b-950a-45d1-aac6-08d6e847185b\" tvg-name=\"KUER NPR Utah\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9bd74227c1d40cd75bfa5512ff4578ffea2bc3adec4b82ca89aa00173e54c2c8.png\" group-title=\"News - International\",KUER NPR Utah",
       "https://kuer.streamguys1.com/high_icy"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"95315f53-e151-4401-89a8-5e19abfb2de4\" tvg-name=\"KUNC\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4fe5204ba9a29137316e85cbfc99dcb585d73f21a1715ac91f56f9935fb40db5.webp\" group-title=\"News - International\",KUNC",
+      "https://ais-sa1.streamon.fm/7891_96k.mp3"
     ],
     [
       "#EXTINF:-1 tvg-id=\"LaltroCorriereTV.it\" tvg-name=\"L'altro Corriere TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/331762bf2671beccb5c992d853a3057a9c7bd1e50795425f1a479b69ec135d81-256.webp\" group-title=\"News - International\",L'altro Corriere TV",
@@ -1061,6 +1085,10 @@
     [
       "#EXTINF:-1 tvg-id=\"News9Live.in\" tvg-name=\"News9Live\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d1eddddc435d0f5d0681645dc4a05beba25ab5fad8c689673e378b79aea573b8-256.webp\" group-title=\"News - International\",News9Live",
       "https://amg01106-amg01106c3-amgplt0844.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"d3714ddf-ef60-4d2c-a8f1-d768669d1f20\" tvg-name=\"Newsradio 95 WXTK\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1c0f8ba488f8dedf7031e56004e671f128e934eea86bfbd9158da224cba51f85.png\" group-title=\"News - International\",Newsradio 95 WXTK",
+      "https://stream.revma.ihrhls.com/zc6675"
     ],
     [
       "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro\" tvg-name=\"NHL AntenaPlay\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c331103239122bbc7c083dd55786d3771c9d26122093a86ff8970cbc4db3365f-256.webp\" group-title=\"Sports - General\",NHL AntenaPlay",
@@ -1389,6 +1417,10 @@
     [
       "#EXTINF:-1 tvg-id=\"05db14df-7414-4eee-a113-1e8127247ccb\" tvg-name=\"香港普通话台\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2cc6a65fee2f185550960e3a2270fd64840f9504c0a1468ed9aafde7e092fc5c.png\" group-title=\"News - International\",香港普通话台",
       "https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"97bf5b64-1745-4d87-8688-9aeb5a5b335f\" tvg-name=\"��� � ����� ������\" tvg-logo=\"\" group-title=\"News - International\",��� � ����� ������",
+      "https://lb-hls.cdn.bg/2032/fls/Burgas.stream/playlist.m3u8"
     ]
   ]
 }
