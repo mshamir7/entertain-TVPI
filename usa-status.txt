@@ -1,13 +1,13 @@
 01 New York - Local News: 3
 02 Soccer: 1
 03 Sports: 5
-04 Entertainment: 13
-05 News: 37
+04 Entertainment: 16
+05 News: 40
 06 Movies: Shorts: 40
 06 Movies: World Classics: 263
-Guide IDs matched: 38 of 57
-Live URL checks: 60
-Manifests returned: 36
+Guide IDs matched: 38 of 63
+Live URL checks: 66
+Manifests returned: 42
 404/410 skipped this run; other results retained. No video playback test.
 CBS News New York: manifest
 FOX 5 New York - Local News: HTTP 302
@@ -18,6 +18,8 @@ NBC Sports NOW: manifest
 Rev'n: manifest
 SportsGrid: manifest
 Stadium: HTTP 400
+30A Georgia Hollywood Review: manifest
+30A Investment Pitch (30A Investment Pitch): manifest
 ABC News: manifest
 ABC News Live: HTTP 404
 AccuWeather NOW: HTTP 302
@@ -28,6 +30,7 @@ Bloomberg Originals: HTTP 301
 Bloomberg TV US Live Event: HTTP 301
 Bloomberg TV US Politics Live Event: HTTP 301
 Bloomberg TV+: HTTP 301
+Botflix News Network: manifest
 CBS News: HTTP 400
 CBS News (Alternate 1): HTTP 302
 CBS News 24/7: manifest
@@ -54,9 +57,12 @@ NBC News NOW: manifest
 Newsmax TV: manifest
 Scripps News: manifest
 USA Today: HTTP 302
-WeatherNation: manifest
+WeatherNation (Alternate 1): manifest
 Yahoo! Finance: manifest
+30A Luxe Life Discovered: manifest
 30A Ridiculous TV: manifest
+30A Sidewalks: manifest
+30A Television Channel: manifest
 48 Hours: HTTP 302
 Botflix TV: manifest
 Docurama: unconfirmed
@@ -73,8 +79,13 @@ Stryk TV: unconfirmed
 PlutoTV/us: 29 matched source schedules
 SamsungTVPlus/us: 21 matched source schedules
 Roku/all: 0 matched source schedules
+30A Georgia Hollywood Review: no listings
+30A Investment Pitch (30A Investment Pitch): no listings
+30A Luxe Life Discovered: no listings
+30A Ridiculous TV: no listings
+30A Sidewalks: no listings
+30A Television Channel: no listings
 48 Hours: PlutoTV/us
-CBS News 24/7: PlutoTV/us
 ABC News: PlutoTV/us
 AccuWeather NOW: SamsungTVPlus/us
 America TeVe: no listings
@@ -85,8 +96,10 @@ Bloomberg TV US Live Event: no listings
 Bloomberg TV US Politics Live Event: no listings
 Bloomberg TV+: PlutoTV/us
 Bloomberg: no listings
+Botflix News Network: no listings
 Botflix TV: no listings
 CBS News: PlutoTV/us
+CBS News 24/7: PlutoTV/us
 CBS News Bay Area: PlutoTV/us
 CBS News Boston: PlutoTV/us
 CBS News Chicago: PlutoTV/us
@@ -129,4 +142,3 @@ USA Today: SamsungTVPlus/us
 FOX 5 New York - Local News: no listings
 WeatherNation: SamsungTVPlus/us
 Yahoo! Finance: SamsungTVPlus/us
-30A Ridiculous TV: no listings
