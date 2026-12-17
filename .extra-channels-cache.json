@@ -1311,10 +1311,6 @@
       "https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8"
     ],
     [
-      "#EXTINF:-1 tvg-id=\"TVKSMNT.pl@HD\" tvg-name=\"TVK SMNT\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/21caf0e8e049e2553722d69e147a2ca7e584dc25d51adb6725cf3e1e09ae4700-256.webp\" group-title=\"Entertainment\",TVK SMNT",
-      "https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8"
-    ],
-    [
       "#EXTINF:-1 tvg-id=\"TVKStella.pl\" tvg-name=\"TVK Stella\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/51d892c3a967bba761ddd8c03307639a9b2b47d6941eedcc8025e54d014b17e1-256.webp\" group-title=\"News - International\",TVK Stella",
       "https://stream.tvkstella.pl/stella/stella.m3u8"
     ],
