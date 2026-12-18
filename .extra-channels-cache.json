@@ -383,6 +383,10 @@
       "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8"
     ],
     [
+      "#EXTINF:-1 tvg-id=\"AcustikTV.mx\" tvg-name=\"Acustik TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/17c753b332015b0671f84d164b2929e7048b69be4636c512def86e1df50eef42-256.webp\" group-title=\"News - International\",Acustik TV",
+      "https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8"
+    ],
+    [
       "#EXTINF:-1 tvg-id=\"AfghanistanInternational.uk\" tvg-name=\"Afghanistan International\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2b3ec06e1db78bbf47ed4786fa7ab69e3c1f1466b8dca2ff789d0d63149a7461-256.webp\" group-title=\"News - International\",Afghanistan International",
       "https://hls.afintl.com/hls/stream.m3u8"
     ],
