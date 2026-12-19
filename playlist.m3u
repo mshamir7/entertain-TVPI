@@ -2217,8 +2217,6 @@ https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 #EXTINF:-1 tvg-id="e0536f77-5035-48d4-9215-3d9cc137d70e" tvg-name="BNR Nieuwsradio" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/caa8b532a7db90ec3677d22c3d9f96205e2957f652d5d5969c22a44779b90cb3.png" group-title="11 International News",BNR Nieuwsradio
 https://stream.bnr.nl/bnr_mp3_128_20
-#EXTINF:-1 tvg-id="BTBInfo.pl" tvg-name="BTB Info" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/416a23b0c6560203acc63c4d5f41102baabbcaf45dde039284d2cc3889c48f1f-256.webp" group-title="11 International News",BTB Info
-https://panel.btb.j00r.us/memfs/928cfb64-fed7-4c27-9937-f5ad72d9d73c.m3u8
 #EXTINF:-1 tvg-id="BuendiaTV.hn" tvg-name="Buendia TV" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/32f1d8de638abcc4a445b99b67709c2836f05fe77795094d06e36e49e2b336cb-256.webp" group-title="11 International News",Buendia TV
 https://novacasthd.com/hls/buendiamundo/index.m3u8
 #EXTINF:-1 tvg-id="CanalI.ve" tvg-name="Canal I" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/548cb11b2aea83c840dd96264ab9b897fff2a9432ca49c3a9790e5a94e9efc4e-256.webp" group-title="11 International News",Canal I
