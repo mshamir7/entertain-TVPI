@@ -599,10 +599,6 @@
       "https://rogers-hls.leanstream.co/rogers/tor680.stream/playlist.m3u8"
     ],
     [
-      "#EXTINF:-1 tvg-id=\"Channel8.iq\" tvg-name=\"Channel8\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a16568117b895a8b580b0392c3835c0b6db2c21d22de8c0983ed92e40432b0cc-256.webp\" group-title=\"News - International\",Channel8",
-      "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8"
-    ],
-    [
       "#EXTINF:-1 tvg-id=\"CheddarNews.us\" tvg-name=\"Cheddar News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a3c7499313097d44465fd46ec7e45f993882ecc96f37225f084a1d79eca836f5-256.webp\" group-title=\"News - USA\",Cheddar News",
       "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8"
     ],
@@ -1023,6 +1019,10 @@
       "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8"
     ],
     [
+      "#EXTINF:-1 tvg-id=\"MaximaTV.ve\" tvg-name=\"Maxima TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6c691bddeb84b3525a1fbf94a4350f294596b2debc89071256b1d59ed232d502-256.webp\" group-title=\"Entertainment\",Maxima TV",
+      "https://maximatv.net/hls/stream.m3u8"
+    ],
+    [
       "#EXTINF:-1 tvg-id=\"7206186e-49c8-498f-aa42-e4397aab039d\" tvg-name=\"MC doualiya\" tvg-logo=\"\" group-title=\"News - International\",MC doualiya",
       "https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3"
     ],
@@ -1083,6 +1083,10 @@
       "https://live1.ottlive.co.in/newsmarathi/newsmarathi/index.m3u8"
     ],
     [
+      "#EXTINF:-1 tvg-id=\"News1.th\" tvg-name=\"News1\" tvg-logo=\"\" group-title=\"News - International\",News1",
+      "https://server1.streamssl.com/stream/news1.m3u8"
+    ],
+    [
       "#EXTINF:-1 tvg-id=\"News9Live.in\" tvg-name=\"News9Live\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d1eddddc435d0f5d0681645dc4a05beba25ab5fad8c689673e378b79aea573b8-256.webp\" group-title=\"News - International\",News9Live",
       "https://amg01106-amg01106c3-amgplt0844.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8"
     ],
@@ -1091,7 +1095,11 @@
       "https://stream.revma.ihrhls.com/zc6675"
     ],
     [
-      "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro\" tvg-name=\"NHL AntenaPlay\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c331103239122bbc7c083dd55786d3771c9d26122093a86ff8970cbc4db3365f-256.webp\" group-title=\"Sports - General\",NHL AntenaPlay",
+      "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro\" tvg-name=\"NHL AntenaPlay\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c331103239122bbc7c083dd55786d3771c9d26122093a86ff8970cbc4db3365f-256.webp\" group-title=\"Sports - General\",NHL AntenaPlay (NHL AntenaPlay)",
+      "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"NHLAntenaPlay.ro\" tvg-name=\"NHL AntenaPlay\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c331103239122bbc7c083dd55786d3771c9d26122093a86ff8970cbc4db3365f-256.webp\" group-title=\"Sports - General\",NHL AntenaPlay (NHL AntenaPlay)",
       "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8"
     ],
     [
@@ -1309,6 +1317,10 @@
     [
       "#EXTINF:-1 tvg-id=\"TVJadran.hr\" tvg-name=\"TV Jadran\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/45c2a6dd4846607819cf95aba2dd7e12620b1954cd0a0b0ca62562c3a0c953a4.png\" group-title=\"News - International\",TV Jadran",
       "https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"TVKSMNT.pl@HD\" tvg-name=\"TVK SMNT\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/21caf0e8e049e2553722d69e147a2ca7e584dc25d51adb6725cf3e1e09ae4700-256.webp\" group-title=\"Entertainment\",TVK SMNT",
+      "https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8"
     ],
     [
       "#EXTINF:-1 tvg-id=\"TVKStella.pl\" tvg-name=\"TVK Stella\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/51d892c3a967bba761ddd8c03307639a9b2b47d6941eedcc8025e54d014b17e1-256.webp\" group-title=\"News - International\",TVK Stella",
