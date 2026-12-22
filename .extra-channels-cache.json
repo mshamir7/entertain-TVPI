@@ -704,6 +704,14 @@
     ],
     [
       "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
+      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
+      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
       "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_2300.m3u8"
     ],
     [
@@ -727,12 +735,12 @@
       "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_500.m3u8"
     ],
     [
-      "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
-      "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8"
+      "#EXTINF:-1 tvg-id=\"France24.fr@Arabic\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
+      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
     ],
     [
-      "#EXTINF:-1 tvg-id=\"France24.fr@French\" tvg-name=\"France 24\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/6/65/FRANCE_24_logo.svg/960px-FRANCE_24_logo.svg.png\" group-title=\"News - International\",France 24 (France 24 French)",
-      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8"
+      "#EXTINF:-1 tvg-id=\"France24.fr@Arabic\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
+      "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8"
     ],
     [
       "#EXTINF:-1 tvg-id=\"France24.fr@Arabic\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
@@ -759,12 +767,12 @@
       "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_500.m3u8"
     ],
     [
-      "#EXTINF:-1 tvg-id=\"France24.fr@Arabic\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
-      "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
+      "#EXTINF:-1 tvg-id=\"France24.fr@English\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
+      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8"
     ],
     [
-      "#EXTINF:-1 tvg-id=\"France24.fr@Arabic\" tvg-name=\"France 24 — Arabic\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Arabic (France 24 Arabic)",
-      "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8"
+      "#EXTINF:-1 tvg-id=\"France24.fr@English\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
+      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8"
     ],
     [
       "#EXTINF:-1 tvg-id=\"France24.fr@English\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
@@ -791,12 +799,12 @@
       "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_500.m3u8"
     ],
     [
-      "#EXTINF:-1 tvg-id=\"France24.fr@English\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
-      "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8"
+      "#EXTINF:-1 tvg-id=\"France24.fr@Spanish\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
+      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
     ],
     [
-      "#EXTINF:-1 tvg-id=\"France24.fr@English\" tvg-name=\"France 24 — English\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/986257c1b52f3c9732c04fb96bb40d489b0e37efe61baf4d37ba8fe6302d49bf-256.webp\" group-title=\"News - International\",France 24 — English (France 24 English)",
-      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8"
+      "#EXTINF:-1 tvg-id=\"France24.fr@Spanish\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
+      "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8"
     ],
     [
       "#EXTINF:-1 tvg-id=\"France24.fr@Spanish\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
@@ -821,14 +829,6 @@
     [
       "#EXTINF:-1 tvg-id=\"France24.fr@Spanish\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
       "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_500.m3u8"
-    ],
-    [
-      "#EXTINF:-1 tvg-id=\"France24.fr@Spanish\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
-      "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
-    ],
-    [
-      "#EXTINF:-1 tvg-id=\"France24.fr@Spanish\" tvg-name=\"France 24 — Spanish\" tvg-logo=\"\" group-title=\"News - International\",France 24 — Spanish (France 24 Español)",
-      "https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8"
     ],
     [
       "#EXTINF:-1 tvg-id=\"581ef69d-8237-4ad4-b8e7-88a23ecb2200\" tvg-name=\"France Info\" tvg-logo=\"https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png\" group-title=\"News - International\",France Info",
@@ -1209,6 +1209,10 @@
     [
       "#EXTINF:-1 tvg-id=\"5f433832-cef9-4149-b533-93457a422279\" tvg-name=\"RNA Canal Internacional\" tvg-logo=\"\" group-title=\"News - International\",RNA Canal Internacional",
       "https://live.paineldj.com.br/proxy/rnangola?mp=/stream"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"Roar.us\" tvg-name=\"Roar\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/26c8084b351939df40caf7ecb9d79b4cf6b6e031bc40016dbc89e77f0c4c60e7-256.webp\" group-title=\"Entertainment\",Roar",
+      "https://fast-channels.sinclairstoryline.com/TBD/index.m3u8"
     ],
     [
       "#EXTINF:-1 tvg-id=\"ROTVValencia.es\" tvg-name=\"ROTV Valencia\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/19981f757ee8948bd0155729f0efd28a9155c2e81025a3013a4a9fbdebc6eb4f.png\" group-title=\"Entertainment\",ROTV Valencia",

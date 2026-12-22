@@ -1,7 +1,7 @@
-Last successful refresh (UTC): 2026-12-21T19:10:15.172417+00:00
+Last successful refresh (UTC): 2026-12-22T16:56:25.567493+00:00
 Matching live channel IDs with listings: 396
-Unique eligible playlist IDs: 1874
-Programme entries: 29193
-Guide size bytes: 4302771
+Unique eligible playlist IDs: 1875
+Programme entries: 29069
+Guide size bytes: 4298588
 Source: https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz
 Guide covers approximately the next 48 hours.
