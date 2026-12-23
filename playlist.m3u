@@ -2187,8 +2187,6 @@ https://webradio3.tda.dz:8001/Internationale_64K.mp3
 https://mbn-ingest-worldsafe.akamaized.net/hls/live/2038900/MBN_Alhurra_Worldsafe_HLS/master.m3u8
 #EXTINF:-1 tvg-id="AlmahriahTV.tr" tvg-name="Almahriah TV" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8f3197530b631998fc0e40f9f169fcef3a09caa26ac99a17ef71db7ee28d243f-256.webp" group-title="11 International News",Almahriah TV
 https://starmenajo.com/hls/almahriah/index.m3u8
-#EXTINF:-1 tvg-id="AlzargaTV.sd" tvg-name="Alzarga TV" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0086bd73b83e43b130d1ea080b6a16d9615a4cdda655cde2f65cb3945b5f12ec.png" group-title="11 International News",Alzarga TV
-https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
 #EXTINF:-1 tvg-id="b7c47992-919b-4d62-890f-d5da7f222fa2" tvg-name="Antena 1 Açores (Portugal)" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/93e571245902327bfe2adf6de42ae677d0ef2c8bdeb4ee3e481e66eac1f618a2-256.webp" group-title="11 International News",Antena 1 Açores (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8
 #EXTINF:-1 tvg-id="765b303c-515b-42c5-854f-fd5f5f206720" tvg-name="Antena 1 Madeira (Portugal)" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0dfc49a618c24a774a40e5943162aaf0d2ef5264904699f3ef92ea0c0c666bb5-256.webp" group-title="11 International News",Antena 1 Madeira (Portugal)
@@ -2599,6 +2597,8 @@ https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8
 https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="7dbbce99-20ff-4d21-adb8-8bfdb7f61bc9" tvg-name="VOV4" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c77ab990c46ac1ed964482c50906b905b9d7dc2df9f998b292520a9cc24d66f8-256.webp" group-title="11 International News",VOV4
 https://audio-lss.vov.vn/live/vov4.m3u8
+#EXTINF:-1 tvg-id="0497d183-ae7a-48b9-9924-8c2c28347b54" tvg-name="VOV5" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c77ab990c46ac1ed964482c50906b905b9d7dc2df9f998b292520a9cc24d66f8-256.webp" group-title="11 International News",VOV5
+https://audio-lss.vov.vn/live/vov5.m3u8
 #EXTINF:-1 tvg-id="2c75cfc5-f403-46a6-8750-b1867a83dd4b" tvg-name="WBUR" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/279752da1e160f81c2b26c5c1af22ae2e1fe9a75286cda6cc9d250450950eabb-256.webp" group-title="11 International News",WBUR
 https://fm909.wbur.org/wbur_www
 #EXTINF:-1 tvg-id="6aca4e25-bf9b-403c-a9f2-43e70ef14cf0" tvg-name="WDR 5 Nachrichten" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7651c7bc704d919557687225b89e926823c2c97e01baaafd47b1a1fadfddaab6.ico" group-title="11 International News",WDR 5 Nachrichten
@@ -2631,8 +2631,12 @@ https://gbw.ynradio.cn/radio/xwgb.stream/playlist.m3u8
 https://globallive.tdm.com.mo/live/rch2a.live/playlist.m3u8
 #EXTINF:-1 tvg-id="05db14df-7414-4eee-a113-1e8127247ccb" tvg-name="香港普通话台" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2cc6a65fee2f185550960e3a2270fd64840f9504c0a1468ed9aafde7e092fc5c.png" group-title="11 International News",香港普通话台
 https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
+#EXTINF:-1 tvg-id="0b2123c9-14f2-4da9-8361-ef8351fd30f1" tvg-name="��� � ����� �����" tvg-logo="" group-title="11 International News",��� � ����� �����
+https://lb-hls.cdn.bg/2032/fls/Shumen.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="97bf5b64-1745-4d87-8688-9aeb5a5b335f" tvg-name="��� � ����� ������" tvg-logo="" group-title="11 International News",��� � ����� ������
 https://lb-hls.cdn.bg/2032/fls/Burgas.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="7fa90aae-8cd9-4b8b-a418-a671d094fd68" tvg-name="��� � ����� ��������" tvg-logo="" group-title="11 International News",��� � ����� ��������
+https://lb-hls.cdn.bg/2032/fls/Kardzhali.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="A2 CNN Albania" tvg-logo="https://i.imgur.com/TgO3Lzi.png" tvg-id="A2CNN.al" tvg-country="AL" group-title="12 Albania",A2 CNN Albania
 https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="ABC News Albania" tvg-logo="https://i.imgur.com/aObcudw.png" tvg-id="ABCNewsAlbania.al" tvg-country="AL" group-title="12 Albania",ABC News Albania

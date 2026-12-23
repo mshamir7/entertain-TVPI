@@ -443,10 +443,6 @@
       "https://starmenajo.com/hls/almahriah/index.m3u8"
     ],
     [
-      "#EXTINF:-1 tvg-id=\"AlzargaTV.sd\" tvg-name=\"Alzarga TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0086bd73b83e43b130d1ea080b6a16d9615a4cdda655cde2f65cb3945b5f12ec.png\" group-title=\"News - International\",Alzarga TV",
-      "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8"
-    ],
-    [
       "#EXTINF:-1 tvg-id=\"AmuTV.us\" tvg-name=\"Amu TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/35e0fea4f4dbad7004802b322983091d038a22b3f68f195f35efc72f6cddabd8-256.webp\" group-title=\"News - USA\",Amu TV",
       "https://jmc-live.ercdn.net/amutv/amutv.m3u8"
     ],
@@ -1367,6 +1363,10 @@
       "https://audio-lss.vov.vn/live/vov4.m3u8"
     ],
     [
+      "#EXTINF:-1 tvg-id=\"0497d183-ae7a-48b9-9924-8c2c28347b54\" tvg-name=\"VOV5\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c77ab990c46ac1ed964482c50906b905b9d7dc2df9f998b292520a9cc24d66f8-256.webp\" group-title=\"News - International\",VOV5",
+      "https://audio-lss.vov.vn/live/vov5.m3u8"
+    ],
+    [
       "#EXTINF:-1 tvg-id=\"Wapp.cl\" tvg-name=\"Wapp\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a17aaac8d8cb4cde2187ba9d5e373a4c24bf0cab55b3d4e00ac7e013919a274f.png\" group-title=\"Entertainment\",Wapp",
       "https://stream.wapptv.cl/video/index.m3u8"
     ],
@@ -1431,8 +1431,16 @@
       "https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8"
     ],
     [
+      "#EXTINF:-1 tvg-id=\"0b2123c9-14f2-4da9-8361-ef8351fd30f1\" tvg-name=\"��� � ����� �����\" tvg-logo=\"\" group-title=\"News - International\",��� � ����� �����",
+      "https://lb-hls.cdn.bg/2032/fls/Shumen.stream/playlist.m3u8"
+    ],
+    [
       "#EXTINF:-1 tvg-id=\"97bf5b64-1745-4d87-8688-9aeb5a5b335f\" tvg-name=\"��� � ����� ������\" tvg-logo=\"\" group-title=\"News - International\",��� � ����� ������",
       "https://lb-hls.cdn.bg/2032/fls/Burgas.stream/playlist.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"7fa90aae-8cd9-4b8b-a418-a671d094fd68\" tvg-name=\"��� � ����� ��������\" tvg-logo=\"\" group-title=\"News - International\",��� � ����� ��������",
+      "https://lb-hls.cdn.bg/2032/fls/Kardzhali.stream/playlist.m3u8"
     ]
   ]
 }
