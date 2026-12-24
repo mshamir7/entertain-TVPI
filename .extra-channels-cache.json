@@ -595,6 +595,10 @@
       "https://rogers-hls.leanstream.co/rogers/tor680.stream/playlist.m3u8"
     ],
     [
+      "#EXTINF:-1 tvg-id=\"Channel8.iq\" tvg-name=\"Channel8\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a16568117b895a8b580b0392c3835c0b6db2c21d22de8c0983ed92e40432b0cc-256.webp\" group-title=\"News - International\",Channel8",
+      "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8"
+    ],
+    [
       "#EXTINF:-1 tvg-id=\"CheddarNews.us\" tvg-name=\"Cheddar News\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a3c7499313097d44465fd46ec7e45f993882ecc96f37225f084a1d79eca836f5-256.webp\" group-title=\"News - USA\",Cheddar News",
       "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8"
     ],

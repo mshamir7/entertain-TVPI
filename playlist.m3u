@@ -2245,6 +2245,8 @@ https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
 https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 tvg-name="Channel News Asia" tvg-logo="https://i.imgur.com/xWglicB.png" tvg-id="CNAInternational.sg" tvg-chno="18" group-title="11 International News",Channel News Asia
 https://www.youtube.com/channel/UC83jt4dlz1Gjl58fzQrrKZg/live
+#EXTINF:-1 tvg-id="Channel8.iq" tvg-name="Channel8" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a16568117b895a8b580b0392c3835c0b6db2c21d22de8c0983ed92e40432b0cc-256.webp" group-title="11 International News",Channel8
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
 #EXTINF:-1 tvg-name="Channels 24" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/76/Channels_TV.jpg" tvg-id="Channels24.ng" tvg-chno="31" group-title="11 International News",Channels 24
 https://www.youtube.com/channelstelevision/live
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xWglicB.png" group-title="11 International News",CNA International
