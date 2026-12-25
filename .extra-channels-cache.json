@@ -939,6 +939,10 @@
       "https://stream.jc1.cz/hls/jc1.m3u8"
     ],
     [
+      "#EXTINF:-1 tvg-id=\"JiangsuPublicNewsChannel.cn\" tvg-name=\"Jiangsu Public & News Channel\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b805d62fd164b566c666082491a9bcafdfe9626b254231480e0ba59531c12065.jpg\" group-title=\"News - International\",Jiangsu Public & News Channel",
+      "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8"
+    ],
+    [
       "#EXTINF:-1 tvg-id=\"JingmenComprehensiveNewsChannel.cn\" tvg-name=\"Jingmen Comprehensive News Channel\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0d958c13971045c35755352eb0123e4234cdee868c1d9c1230986948737f808c-256.webp\" group-title=\"News - International\",Jingmen Comprehensive News Channel",
       "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036"
     ],
@@ -1113,6 +1117,18 @@
     [
       "#EXTINF:-1 tvg-id=\"ntv.al\" tvg-name=\"ntv\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e0c45ce345dbee4b884133c5a72bde8f629ff978c0e51d511a30300b2bff420d.png\" group-title=\"News - International\",ntv",
       "https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"NWEconomie.tg\" tvg-name=\"NW Economie\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c3676cbef9fbf43129f86439a7812c87f5371d19e34bdca360f413ec2eb163b4.png\" group-title=\"News - International\",NW Economie",
+      "https://hls.newworldtv.com/nw-economie/video/live.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"NWInfo.tg\" tvg-name=\"NW Info\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/546a109dd8e1dd89691cf58e9c5312cc652f6009e434284c08bdf934933b409b.png\" group-title=\"News - International\",NW Info",
+      "https://hls.newworldtv.com/nw-info/video/live.m3u8"
+    ],
+    [
+      "#EXTINF:-1 tvg-id=\"NWInfo2.tg\" tvg-name=\"NW Info 2\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/faced21a1d8a3a2b8f43a5edd23e77dba15f177a621958a0cf75c8f26b7a7f9a.png\" group-title=\"News - International\",NW Info 2",
+      "https://hls.newworldtv.com/nw-info-2/video/live.m3u8"
     ],
     [
       "#EXTINF:-1 tvg-id=\"OcioNewsTV.es@HD\" tvg-name=\"OcioNews TV\" tvg-logo=\"https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/794037e07411f0bb7888fefc1d8b92c61744b682f1515464e07026b2d9ff2450.webp\" group-title=\"News - International\",OcioNews TV",

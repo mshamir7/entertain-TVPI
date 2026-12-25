@@ -2425,6 +2425,8 @@ https://7epd6o8edk9b-hls-live.wmncdn.net/inh24/live.stream/playlist.m3u8
 https://news-stream.iowapublicradio.org/News.mp3
 #EXTINF:-1 tvg-id="IraneFardaTV.uk" tvg-name="IraneFarda TV" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fbb86b366406778f30b0f5a56130ad652274e83a41b574e234355cee46d209fd-256.webp" group-title="11 International News",IraneFarda TV
 https://iranefardalive.com/stream/live.m3u8
+#EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn" tvg-name="Jiangsu Public & News Channel" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b805d62fd164b566c666082491a9bcafdfe9626b254231480e0ba59531c12065.jpg" group-title="11 International News",Jiangsu Public & News Channel
+https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
 #EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn" tvg-name="Jingmen Comprehensive News Channel" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0d958c13971045c35755352eb0123e4234cdee868c1d9c1230986948737f808c-256.webp" group-title="11 International News",Jingmen Comprehensive News Channel
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 #EXTINF:-1 tvg-name="Joy News" tvg-logo="https://i.imgur.com/kGuMNmR.png" tvg-id="JoyNews.gh" tvg-chno="40" group-title="11 International News",Joy News
@@ -2489,6 +2491,12 @@ https://nhk.lls.pbs.org/index.m3u8
 https://videohd.live:19360/8076/8076.m3u8
 #EXTINF:-1 tvg-id="ntv.al" tvg-name="ntv" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e0c45ce345dbee4b884133c5a72bde8f629ff978c0e51d511a30300b2bff420d.png" group-title="11 International News",ntv
 https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
+#EXTINF:-1 tvg-id="NWEconomie.tg" tvg-name="NW Economie" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c3676cbef9fbf43129f86439a7812c87f5371d19e34bdca360f413ec2eb163b4.png" group-title="11 International News",NW Economie
+https://hls.newworldtv.com/nw-economie/video/live.m3u8
+#EXTINF:-1 tvg-id="NWInfo.tg" tvg-name="NW Info" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/546a109dd8e1dd89691cf58e9c5312cc652f6009e434284c08bdf934933b409b.png" group-title="11 International News",NW Info
+https://hls.newworldtv.com/nw-info/video/live.m3u8
+#EXTINF:-1 tvg-id="NWInfo2.tg" tvg-name="NW Info 2" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/faced21a1d8a3a2b8f43a5edd23e77dba15f177a621958a0cf75c8f26b7a7f9a.png" group-title="11 International News",NW Info 2
+https://hls.newworldtv.com/nw-info-2/video/live.m3u8
 #EXTINF:-1 tvg-id="9b608944-46f1-45e0-99d6-365206721cc6" tvg-name="Onca Cero Alzira" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cfaee70098b555cfe924c5f0de2107f3a180635d6ac4606d67ea673177d021fc.ico" group-title="11 International News",Onca Cero Alzira
 https://atres-live.ondacero.es/live/delegaciones/oc/alzira/master.m3u8
 #EXTINF:-1 tvg-id="bc2ce3c1-4adc-45a4-950e-382e49797868" tvg-name="Onda Cero (Eventos 1)" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ae59220498b2603a6e60d6aa6f88cc68b6bb1f4d7751c900929e59c833bb24fe.svg" group-title="11 International News",Onda Cero (Eventos 1)

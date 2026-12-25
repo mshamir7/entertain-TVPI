@@ -1,5 +1,5 @@
-Last refresh attempt (UTC): 2026-12-24T16:36:25.135527+00:00
-Unique stream URLs: 3472
+Last refresh attempt (UTC): 2026-12-25T16:39:43.706605+00:00
+Unique stream URLs: 3476
 International: 2200 entries
 Public TV: 108 entries
 News: 32 entries
@@ -7,15 +7,15 @@ Sports: 24 entries
 Weather: 8 entries
 Movies: reused last successful list (HTTPError)
 
-Targeted additions: 292
+Targeted additions: 296
 Selected sports/entertainment candidates: 4
 Publisher streams: 49 additional URLs (retrieved)
-Broadcast Atlas official: 239 additional URLs (retrieved)
+Broadcast Atlas official: 243 additional URLs (retrieved)
 Sports - Soccer: 1
 Sports - News and Talk: 2
 Sports - General: 7
 Entertainment: 53
 News - USA: 38
-News - International: 191
+News - International: 195
 Local - New York: 3 entries (including existing feeds)
 Order: USA first; identical URLs removed, alternate feeds retained.
